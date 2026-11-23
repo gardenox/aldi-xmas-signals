@@ -638,8 +638,13 @@ const fmtShort=d=>{if(!d)return "";const x=new Date(d+"T12:00:00");return isNaN(
 const fmtNum=n=>Number(n).toLocaleString(L().locale);
 const fmtCompact=n=>Number(n).toLocaleString(L().locale,{notation:"compact",maximumFractionDigits:1});
 const isNum=v=>typeof v==="number"&&isFinite(v);
-const MOM_ALIAS={steady:"stable",rising:"growing",new:"emerging",fading:"declining"};
-const momKey=t=>{let k=String((t.momentum&&t.momentum.status)||"").toLowerCase().trim();k=MOM_ALIAS[k]||k;return MOM[k]?k:"stable";};
+/* momentum: the four standard labels, plus free wording mapped by meaning ("Heating up" -> growing, "Steady and growing" -> growing, "Cooling" -> declining) */
+const momNorm=v=>{const k=String(typeof v==="object"&&v?v.status:v||"").toLowerCase().trim();if(MOM[k])return k;
+  if(/declin|fad|cool|falling|slow|down/.test(k))return "declining";
+  if(/grow|heat|ris|surg|accel|climb|up\b|build|ramp|spik|strong/.test(k))return "growing";
+  if(/emerg|new|nascent|early|insufficient|weak/.test(k))return "emerging";
+  return "stable";};
+const momKey=t=>momNorm(t.momentum);
 const confKey=t=>{const k=String(t.dataConfidence||"").toLowerCase().trim();return CONF_RANK[k]!=null?k:null;};
 const momLabel=k=>L().mom[k][0];
 const confRank=t=>{const k=confKey(t);return k?CONF_RANK[k]:1;};

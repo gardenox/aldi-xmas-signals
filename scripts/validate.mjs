@@ -20,8 +20,9 @@ export function validateReport(r, lang) {
     if (!t.themeName) e.push(q("themeName missing"));
     if (!t.shortLabel) e.push(q("shortLabel missing"));
     if (!(t.summary && t.summary.description)) e.push(q("summary.description missing"));
-    const m = String((t.momentum && t.momentum.status) || "").toLowerCase();
-    if (!MOM.includes(m)) e.push(q("momentum.status '" + m + "' is not one of " + MOM.join("/")));
+    const m = String((t.momentum && t.momentum.status) || "").trim();
+    if (!m) e.push(q("momentum.status missing"));
+    /* any wording is accepted: the site maps it to growing/stable/emerging/declining by meaning */
     if (!Array.isArray(t.dataSources)) e.push(q("dataSources missing"));
   });
   const ap = r.actionPlan || {};

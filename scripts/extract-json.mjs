@@ -22,7 +22,10 @@ if (/^\s*"/.test(t)) { try { t = JSON.parse(t); } catch {} }
 t = t
   .replace(/<\/?strong>/gi, "__")
   .replace(/<\/?em>/gi, "_")
-  .replace(/<\/?(p|br|div|span)[^>]*>/gi, "\n");
+  .replace(/<\/?(p|br|div)[^>]*>/gi, "\n")
+  /* inline tags the email adds inside JSON strings: keep their text, drop the tag (links, code, spans) */
+  .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, "$1")
+  .replace(/<\/?(a|code|span|b|i|u|font)\b[^>]*>/gi, "");
 
 const named = { quot: '"', apos: "'", amp: "&", lt: "<", gt: ">", nbsp: " " };
 const unescape = s => s

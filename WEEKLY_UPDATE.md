@@ -8,6 +8,7 @@ These are the instructions the weekly scheduled task follows. They can also be r
 - Read it with get_thread in PLAIN_TEXT format and save `plaintextBody` exactly as returned to `email.txt` (scratch folder). Do not retype or tidy it.
 - Run `node scripts/extract-json.mjs email.txt raw.json`. The email arrives HTML-escaped with underscores turned into `<em>` tags; the script undoes this and checks the theme ids. If it fails, try the message's html body the same way before giving up.
 - If no email is found, stop and send the "nothing new" note (step 6).
+- Repeat check: if the totals, themes and example posts are the same as the latest published period with only the dates changed, do not publish; report it as a repeat.
 
 ## 2. Decide whether it is new
 - Work out the period end date (`end`, YYYY-MM-DD) from `meta.timeframe`. If the timeframe is missing, use the day before `meta.analysisDate`. `start` = end minus 27 days, unless the timeframe gives the start.
@@ -24,7 +25,7 @@ These are the instructions the weekly scheduled task follows. They can also be r
 - `fr.json` (French for Belgium, fr-BE) and `nl.json` (Flemish Dutch, nl-BE): full translations of the English report, plus `headlineStats` and a `shortLabel` on every theme.
   - Same structure, same themeIds in the same order.
   - Translate: all prose, themeName, timeframe, pillar names (use the glossary below).
-  - Keep unchanged: hashtags, @handles, quoted post text, brand names, platform and channel names (Instagram Reels, Facebook, TikTok, Pinterest…), `momentum.status`, `dataSources`, `isCrossPlatform`, numbers.
+  - Keep unchanged: hashtags, @handles, quoted post text, brand names, platform and channel names (Instagram Reels, Facebook, TikTok, Pinterest…), `momentum.status` (any wording is fine, e.g. "Heating up": the site maps it to Growing/Stable/Emerging/Declining, so never block a run over it), `dataSources`, `isCrossPlatform`, numbers.
   - Local number style: FR "2 000", "+60 %" (narrow no-break space before %); NL "2.000", "+60%".
   - Example posts (`themes[].exampleContent[]`, when the run includes them): copy every field unchanged (platform, author, followers, language, date, format, `postText`, `translationEn`, engagement, `url`). Only two fields change per language: translate `whyItMatters`, and set `translationLocal` to a translation of `postText` into that report's language, or `null` when the post is already in that language. In the English report, `translationLocal` = `translationEn`. Never alter `postText` or `url`.
   - `meta`: copy `totalMentions`, `platformMix`, `languageMix`, `searchId` and other numbers unchanged into every language; translate only `reportTitle` and `timeframe`.
