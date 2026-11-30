@@ -1,0 +1,1234 @@
+{
+ "id": "2026-11-30",
+ "start": "2026-11-03",
+ "end": "2026-11-30",
+ "analysisDate": "2026-11-30",
+ "netSentiment": null,
+ "addedAt": "2026-11-30T10:40:19.831Z",
+ "reports": {
+  "en": {
+   "meta": {
+    "reportTitle": "Early Christmas Signals Analysis - Belgium (Last 4 Weeks, all platforms incl. TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-11-30",
+    "timeframe": "Tuesday 3 November 2026 → Monday 30 November 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 153357,
+    "platformMix": {
+     "instagram": 79992,
+     "facebook": 72267,
+     "tiktok": 1147
+    },
+    "languageMix": {
+     "fr": 121056,
+     "nl": 32301
+    }
+   },
+   "executiveSummary": {
+    "overview": "Over the rolling four weeks to 30 November, Belgian early-Christmas discourse reached ~153,400 mentions and climbed steadily to a 7,138-mention peak on 27 November, lifted by a Black Friday x Christmas gifting overlap. Daily volume held a strong 5,000-7,100/day band across the second half of the window. The conversation is Instagram-led (80.0k) with Facebook now almost level (72.3k), and TikTok a thin sliver (1,147) as expected for this feed. Four themes dominate: Christmas giveaways/concours (the single largest driver of top-visibility content), advent calendars, DIY/handmade & festive baking, and festive decor/trees/markets.",
+    "dominantMood": "Anticipatory, joyful and increasingly deal-driven - 'la magie de Noël' framing recurs constantly, now layered with Black Friday 'bon plan' urgency. The mood is excited and gift-focused, driven by gift-idea hunting, advent-calendar reveals, festive baking and giveaway participation rather than complaint.",
+    "culturalNuances": "The feed skews heavily Francophone (fr 121k vs nl 32k, ~79/21), a known, signed-off characteristic. French content leans into concours/calendrier de l'avent/magie de Noël; Dutch volume centres on kerst, kerstsfeer, kerstdecoratie, kerstmarkt and feestdagen. Sinterklaas (6 Dec) now sits immediately ahead in the Flemish calendar and should be treated as a distinct gifting moment, not merged into Christmas.",
+    "commercialOpportunity": "Advent calendars + value gift ideas + DIY/baking are the clearest ALDI white space: premium beauty/brand calendar giveaways dominate reach but leave an open lane for an affordable, family-oriented advent, baking and gift-idea proposition. With Black Friday now folded into the conversation, a value 'festive abundance for less' message is especially timely, and the giveaway mechanic remains the most engagement-efficient format in-market."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Christmas giveaways & concours (advent-calendar & gift prizes)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - Black Friday overlap",
+      "timelineDetails": "Dominant across the top-visibility set; concours volume builds from early November, intensifies through the 24-27 Nov Black Friday window (peak day 27 Nov, 7,138 mentions) as brands stack giveaway + discount mechanics before December."
+     },
+     "summary": {
+      "description": "By far the highest-reach content type in the window: branded and creator-led giveaway ('concours'/'giveaway') posts, most offering advent calendars, gift bundles or big-ticket prizes with follow/like/tag/repost mechanics and tirage-au-sort deadlines clustered 23 Nov-10 Dec. Beauty, food, toy and home brands dominate, and many now pair the giveaway with an explicit Black Friday discount code.",
+      "languageBreakdown": {
+       "dutchFlanders": "Lighter in NL but present via kerstcadeau / advent giveaways; Flemish participation mirrors the FR mechanic.",
+       "frenchWallonia": "The engine of the theme - 'concours', 'jeu concours', 'calendrier de l'avent à gagner' recur across nearly every top post."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Highest-ROI, lowest-cost format in-market. A simple ALDI advent-calendar or festive-hamper giveaway with tag-a-friend mechanics - optionally tied to a Black Friday value message - would ride an already-proven engagement wave and build first-party reach ahead of December.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Gagne ton calendrier de l'Avent ALDI / Win jouw ALDI-adventskalender' - a value-led giveaway positioning affordable festive abundance against the premium-prize crowd.",
+       "keyPillars": [
+        "Tag-a-friend mechanic",
+        "Advent-calendar / hamper prize",
+        "Black Friday value tie-in",
+        "Bilingual FR/NL execution"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "yanissaxoxo",
+       "authorName": "Yanissa 💖",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1492614,
+       "language": "fr",
+       "postDate": "2026-11-18",
+       "contentFormat": "Image post",
+       "postText": "🎄🎁 NOËL AVANT L'HEURE !! ❤️\n\nAvec @allianz_france, on a décidé de vous gâter comme jamais ! 😭🎅🏽\n\n5 CADEAUX INCROYABLES À GAGNER :\n\n📱 iPhone 18 Pro Max + AirPods 5\n\n💻 MacBook Air\n\n✨ Dyson V12 Detect Slim\n\n💇🏽♀️ Shark Glam Multi-Styler\n\n💄 Carte cadeau Sephora de 400 €",
+       "translationEn": "🎄🎁 CHRISTMAS EARLY!! ❤️ With @allianz_france we decided to spoil you like never before! 5 INCREDIBLE GIFTS TO WIN: iPhone 18 Pro Max + AirPods 5, MacBook Air, Dyson V12 Detect Slim, Shark Glam Multi-Styler, 400 EUR Sephora gift card.",
+       "engagement": {
+        "likes": 34247,
+        "comments": 70651,
+        "shares": null,
+        "views": null,
+        "total": 70651
+       },
+       "url": "https://www.instagram.com/p/Df4-bOggmJp/",
+       "whyItMatters": "The single highest-engagement post in the window - proof that 'Noël avant l'heure' giveaway framing drives the deepest comment activity. An ALDI value-hamper version could capture the same mechanic at a fraction of the prize cost.",
+       "translationLocal": "🎄🎁 CHRISTMAS EARLY!! ❤️ With @allianz_france we decided to spoil you like never before! 5 INCREDIBLE GIFTS TO WIN: iPhone 18 Pro Max + AirPods 5, MacBook Air, Dyson V12 Detect Slim, Shark Glam Multi-Styler, 400 EUR Sephora gift card."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556316,
+       "language": "fr",
+       "postDate": "2026-11-23",
+       "contentFormat": "Reel",
+       "postText": "CONCOURS D'UNE VALEUR DE 900€ 🎁\n\nÀ gagner: un aspirateur robot Roborock Qrevo Edge 2 😍\n\nPour participer, c'est très simple :\n\n1. Liker cette publication\n2. S'abonner à @roborockfr et @madroledefamille\n3. Inviter des amis en commentaire (1 commentaire = 1 chance supplémentaire 🍀)",
+       "translationEn": "GIVEAWAY WORTH 900 EUR. To win: a Roborock Qrevo Edge 2 robot vacuum. To enter: 1. Like this post 2. Follow @roborockfr and @madroledefamille 3. Invite friends in the comments (1 comment = 1 extra chance). The post also flags a Black Friday 420 EUR discount plus a 5% code.",
+       "engagement": {
+        "likes": 19185,
+        "comments": 16541,
+        "shares": null,
+        "views": null,
+        "total": 16541
+       },
+       "url": "https://www.instagram.com/reel/DgGI-9PiTBG/",
+       "whyItMatters": "A textbook Black-Friday-meets-Christmas giveaway: big-ticket prize + explicit discount code, closing 30 Nov. Shows the discount-plus-giveaway stack ALDI can replicate affordably with a festive hamper.",
+       "translationLocal": "GIVEAWAY WORTH 900 EUR. To win: a Roborock Qrevo Edge 2 robot vacuum. To enter: 1. Like this post 2. Follow @roborockfr and @madroledefamille 3. Invite friends in the comments (1 comment = 1 extra chance). The post also flags a Black Friday 420 EUR discount plus a 5% code."
+      }
+     ],
+     "shortLabel": "Giveaways &\nconcours"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Advent calendars (calendrier de l'Avent / adventskalender)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - pre-1-December surge",
+      "timelineDetails": "'calendrier de l'avent' registers ~4,550 topic mentions and ~3,130 hashtag uses; momentum peaks in the final days before 1 December openings, with explicit 'derniers / last chance' urgency across top posts."
+     },
+     "summary": {
+      "description": "Advent calendars are the defining product of the season - beauty/gourmet/kids calendars drive both giveaways and organic 'what's inside' reveals, alongside strong DIY-calendar content. 'Last chance / derniers stocks' urgency is explicit in multiple top posts as the 1 December opening nears.",
+      "languageBreakdown": {
+       "dutchFlanders": "Present as adventskalender / kerstcadeau; quieter but genuine Flemish interest in gourmet and kids' calendars.",
+       "frenchWallonia": "Very strong - 'calendrier de l'avent' is a top-8 topic and recurs in nearly every high-reach giveaway."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "The category's hero product. ALDI's affordable advent-calendar range (food, kids, beauty) is a direct, ownable answer to a market dominated by expensive premium calendars - a clear value white space right at the 1 December opening moment.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook",
+        "TikTok"
+       ],
+       "creativeConcept": "'Unbox the ALDI advent calendar' daily-reveal series - value-for-money framing, FR/NL, with a kids/family angle distinct from the premium-beauty crowd.",
+       "keyPillars": [
+        "Daily reveal / countdown to 1 Dec",
+        "Value vs premium contrast",
+        "Family & kids calendars",
+        "Bilingual FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556877,
+       "language": "fr",
+       "postDate": "2026-11-27",
+       "contentFormat": "Reel",
+       "postText": "MÉGA CONCOURS KINDER 🎁\n\n𝘔̀ 𝘌𝘈𝘌𝘕𝘌𝙛 : Une énorme boule à neige KINDER avec à l'intérieur…\n🎄 Deux calendriers de l'Avent Kinder\n🍫 Des Kinder Mini Friends Lait\n🎁 Des Kinder Surprise Noël\n🎅🏼 Un Père Noël en chocolat Kinder",
+       "translationEn": "MEGA KINDER GIVEAWAY. TO WIN: a huge KINDER snow globe containing... two Kinder Advent Calendars, Kinder Mini Friends Milk, Kinder Surprise Christmas, a Kinder chocolate Santa. Follow @kinderfr and @madroledefamille; ends Friday 4 December.",
+       "engagement": {
+        "likes": 6099,
+        "comments": 7227,
+        "shares": null,
+        "views": null,
+        "total": 7227
+       },
+       "url": "https://www.instagram.com/reel/DgQY3DXMn7y/",
+       "whyItMatters": "A family-food advent-calendar giveaway from a major FMCG brand - exactly the affordable, family-gifting advent positioning ALDI can own with its own-label food calendars.",
+       "translationLocal": "MEGA KINDER GIVEAWAY. TO WIN: a huge KINDER snow globe containing... two Kinder Advent Calendars, Kinder Mini Friends Milk, Kinder Surprise Christmas, a Kinder chocolate Santa. Follow @kinderfr and @madroledefamille; ends Friday 4 December."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "choose_app",
+       "authorName": "Choose",
+       "authorType": "Brand",
+       "authorFollowers": 418512,
+       "language": "fr",
+       "postDate": "2026-11-14",
+       "contentFormat": "Reel",
+       "postText": "[CONCOURS] C'est votre ultime chance d'attraper le tout dernier Calendrier de l'Avent Kids 🧳 24 marques, 24 surprises d'une valeur de 280€, de quoi émerveiller les petits de 3 à 8 ans en attendant Noël.",
+       "translationEn": "[GIVEAWAY] It's your last chance to grab the very last Kids Advent Calendar. 24 brands, 24 surprises worth 280 EUR, to delight little ones aged 3 to 8 while waiting for Christmas.",
+       "engagement": {
+        "likes": 2052,
+        "comments": 2789,
+        "shares": null,
+        "views": null,
+        "total": 2789
+       },
+       "url": "https://www.instagram.com/reel/Dft2t9ftQyZ/",
+       "whyItMatters": "A kids' advent calendar framed around 'last chance' urgency and family delight - precisely the value-family positioning ALDI can own against the premium beauty-calendar field.",
+       "translationLocal": "[GIVEAWAY] It's your last chance to grab the very last Kids Advent Calendar. 24 brands, 24 surprises worth 280 EUR, to delight little ones aged 3 to 8 while waiting for Christmas."
+      }
+     ],
+     "shortLabel": "Advent\ncalendars"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, handmade gifts & festive baking",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "'faitmain' (1,919), 'artisanat' (1,208) plus diychristmas/upcycling hashtags and a rising festive-baking stream sustain consistent craft-and-kitchen content throughout the window, intensifying in the final week as the 1 December deadline nears."
+     },
+     "summary": {
+      "description": "A warm, authentic make-at-home economy: DIY advent calendars, handmade gift tutorials, upcycling projects and - increasingly in the final week - festive baking (Christmas biscuits, brioche). These posts carry strong emotional resonance around giving time and effort, and skew toward sustainability and family-together framing.",
+      "languageBreakdown": {
+       "dutchFlanders": "Present via knutselen / kerst-DIY and kerstbaksels; smaller but engaged maker and baking audience.",
+       "frenchWallonia": "Leads with 'fait main', 'artisanat', DIY advent calendars and festive baking recipes (biscuits de Noël, brioche)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Aligns ALDI with affordable, hands-on, family festivity. ALDI baking ingredients, craft and decor supplies can be positioned as the toolkit for a homemade Christmas - a value-and-values message with strong seasonal pull.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "'Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI' - DIY advent-calendar, homemade-gift and festive-baking tutorials using affordable ALDI supplies.",
+       "keyPillars": [
+        "DIY advent calendar",
+        "Festive baking (biscuits / brioche)",
+        "Homemade & upcycled gifts",
+        "Value supplies toolkit"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "A mega baking creator tying Christmas biscuits to family togetherness - exactly the affordable festive-baking territory ALDI's ingredients range can own, with a recipe-share mechanic that drives comments.",
+       "translationLocal": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "flavie_peartree",
+       "authorName": "Flavie Poirier DIY I DECO I UPCYCLING",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 797499,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Direct dans mon TOP 3 des calendriers que j'ai créé !!! \n\nLe calendrier de l'avent chez moi c'est sacré, ma maman en met même un (celui qu'on avait quand on était petits) lorsque l'on retourne à la maison fin décembre 🥹❤️ Et je crois que c'est le DIY de Noël que j'attends (et vous aussi) avec le plus d'impatience chaque année 🥰 !",
+       "translationEn": "Straight into my TOP 3 of the calendars I've created!!! The advent calendar is sacred at home - my mum even puts out the one we had as kids when we go home in late December. And I think it's the Christmas DIY I (and you) look forward to most every year!",
+       "engagement": {
+        "likes": 15746,
+        "comments": 1154,
+        "shares": null,
+        "views": null,
+        "total": 1154
+       },
+       "url": "https://www.instagram.com/reel/DgVeUQZRGWk/",
+       "whyItMatters": "A high-like DIY advent-calendar reveal wrapped in family nostalgia - the emotional, homemade framing ALDI can tap with affordable craft and decor supplies.",
+       "translationLocal": "Straight into my TOP 3 of the calendars I've created!!! The advent calendar is sacred at home - my mum even puts out the one we had as kids when we go home in late December. And I think it's the Christmas DIY I (and you) look forward to most every year!"
+      }
+     ],
+     "shortLabel": "DIY &\nbaking"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Festive decor, trees & Christmas markets",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up",
+      "timelineDetails": "'marché de noël' (~8,970 topic), 'sapin' (~13,960 kw) and kerstdecoratie/kerstsfeer/kerstboom sustain high volume; the Galeries Lafayette tree debate drove opinion-led engagement mid-November and tree-reveal content rose into late November."
+     },
+     "summary": {
+      "description": "Decor and ambiance are a core pillar: Christmas-tree reveals, decorating hacks, 'kerstsfeer' mood content and Christmas-market anticipation ('marché de noël' is now a top-2 topic). A viral debate over the Galeries Lafayette cardboard/kraft tree shows decor can also drive opinion-led virality.",
+      "languageBreakdown": {
+       "dutchFlanders": "Strong NL decor cluster - kerstdecoratie, kerstsfeer, kerstboom, kerstmarkt are among the top Dutch terms.",
+       "frenchWallonia": "Leads on sapin, décoration, marché de noël and 'magie de Noël' ambiance."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Decor is a high-volume, visually shoppable category. ALDI's affordable decor and tree range can be positioned around 'create the magic for less', with a no-drill/renter-friendly hacks angle that already performs strongly.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'La magie de Noël à petit prix / Kerstsfeer voor minder' - affordable decor styling and no-drill decorating hacks, FR/NL.",
+       "keyPillars": [
+        "Affordable decor styling",
+        "No-drill / renter-friendly hacks",
+        "Tree & ambiance",
+        "Bilingual FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "A nano creator's no-drill decorating hack earned 96k likes - huge engagement efficiency. Renter-friendly, low-cost decor hacks are a proven, highly shareable format for ALDI's value decor range.",
+       "translationLocal": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "justinewdm",
+       "authorName": "JUSTINE WDM |",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 364133,
+       "language": "fr",
+       "postDate": "2026-11-24",
+       "contentFormat": "Reel",
+       "postText": "It's tiiiiiime 🎄 Alors comment vous trouvez l'abri des brebis en mode Noël ? 🥹",
+       "translationEn": "It's tiiiiiime 🎄 So what do you think of 'l'abri des brebis' in full Christmas mode?",
+       "engagement": {
+        "likes": 27906,
+        "comments": 2164,
+        "shares": null,
+        "views": null,
+        "total": 2164
+       },
+       "url": "https://www.instagram.com/reel/DgIe3_yNWsU/",
+       "whyItMatters": "A high-like festive home-reveal ('in Christmas mode') - shows the aspirational decor-transformation format that drives passive reach, adaptable to ALDI value decor styling.",
+       "translationLocal": "It's tiiiiiime 🎄 So what do you think of 'l'abri des brebis' in full Christmas mode?"
+      }
+     ],
+     "shortLabel": "Decor &\nmarkets"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "Now through 1 December: ride the Black-Friday-into-Christmas overlap - value advent-calendar and gift-idea teasers plus a tag-a-friend giveaway, timed to close around the 1 December calendar openings while concours momentum is at its peak.",
+     "sinterklaasPause": "1-6 December: in Flanders, pivot messaging toward Sinterklaas gifting and ease hard Christmas-sell in NL; keep a lighter festive presence in Wallonia/Brussels where Sinterklaas is less central.",
+     "peakCampaign": "7-24 December: full festive push - decor 'magie à petit prix', homemade/DIY gifting, festive baking and last-minute value gift ideas, scaling to the Christmas run-in."
+    },
+    "keyContentPillars": [
+     "Value advent calendars (daily reveals)",
+     "Tag-a-friend festive giveaway (Black Friday tie-in)",
+     "Festive baking & homemade gifts",
+     "No-drill / value decor hacks",
+     "Bilingual FR/NL execution"
+    ],
+    "regionalStrategy": {
+     "flanders": "Respect Sinterklaas (6 Dec) as a distinct gifting peak; lead NL content on kerstsfeer, kerstdecoratie and kerstmarkt, and hold the Christmas crescendo for after 6 December.",
+     "walloniaBrussels": "Francophone-first and the volume engine: lead on calendrier de l'avent, concours, cadeaux, baking and 'magie de Noël', running continuous festive activity from now through 24 December."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Sentiment not separately scored this run; mood read qualitatively from dominant 'magie de Noël'/giveaway/Black-Friday framing in top content - directional, not a precise net-sentiment figure.",
+    "topContentCaveat": "Top content ranked by visibility and is France-heavy within the Francophone feed; several top posts are FR-market giveaways rather than Belgium-specific - treat as directional signal of in-market creative formats, not a Belgium-only sample.",
+    "tiktokCaveat": "TikTok volume is very thin (1,147 mentions, <1%), a known characteristic of this feed; TikTok themes are inferred from the cross-platform pattern rather than a robust standalone sample.",
+    "geoCaveat": "The ~79/21 French/Dutch skew is an expected, signed-off characteristic of this category feed and not a data error; Flemish signal is genuinely lighter and should be read as indicative.",
+    "baselineCaveat": "No prior-period baseline pulled this run; volume trend is read from the within-window daily series (rising to a 7,138 peak on 27 Nov, Black Friday). The final day (30 Nov) is a partial-day boundary of the rolling window and under-counts - not an ingestion gap."
+   },
+   "headlineStats": [
+    {
+     "value": "7,138",
+     "label": "Peak mentions per day, 27 Nov (Black Friday)"
+    },
+    {
+     "value": "80.0k",
+     "label": "Instagram mentions, the leading platform"
+    },
+    {
+     "value": "72.3k",
+     "label": "Facebook mentions, almost level with Instagram"
+    },
+    {
+     "value": "79 / 21",
+     "label": "French / Dutch split in %, directional"
+    }
+   ]
+  },
+  "fr": {
+   "meta": {
+    "reportTitle": "Analyse des signaux précoces de Noël – Belgique (4 dernières semaines, toutes plateformes dont TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-11-30",
+    "timeframe": "Mardi 3 novembre 2026 → lundi 30 novembre 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 153357,
+    "platformMix": {
+     "instagram": 79992,
+     "facebook": 72267,
+     "tiktok": 1147
+    },
+    "languageMix": {
+     "fr": 121056,
+     "nl": 32301
+    }
+   },
+   "executiveSummary": {
+    "overview": "Sur les quatre semaines glissantes jusqu'au 30 novembre, la conversation belge autour d'un Noël précoce a atteint environ 153 400 mentions et a progressé régulièrement jusqu'à un pic de 7 138 mentions le 27 novembre, porté par le chevauchement entre Black Friday et les cadeaux de Noël. Le volume quotidien s'est maintenu dans une fourchette solide de 5 000 à 7 100 mentions par jour sur la seconde moitié de la période. La conversation est menée par Instagram (80,0k), Facebook étant désormais presque au même niveau (72,3k), et TikTok reste marginal (1 147), comme attendu pour ce flux. Quatre thèmes dominent : les concours et giveaways de Noël (premier moteur des contenus les plus visibles), les calendriers de l'Avent, le DIY, le fait main et la pâtisserie festive, et la déco festive, les sapins et les marchés.",
+    "dominantMood": "Une attente joyeuse, de plus en plus tournée vers les bonnes affaires : le registre « la magie de Noël » revient sans cesse, désormais doublé de l'urgence « bon plan » du Black Friday. L'humeur est enthousiaste et centrée sur les cadeaux, portée par la recherche d'idées cadeaux, les révélations de calendriers de l'Avent, la pâtisserie festive et la participation aux concours, plutôt que par des plaintes.",
+    "culturalNuances": "Le flux est très majoritairement francophone (121k en français contre 32k en néerlandais, environ 79/21), une caractéristique connue et validée. Les contenus en français misent sur concours, calendrier de l'avent et magie de Noël ; le volume en néerlandais se concentre sur kerst, kerstsfeer, kerstdecoratie, kerstmarkt et feestdagen. Sinterklaas (Saint-Nicolas, 6 décembre) arrive désormais tout de suite dans le calendrier flamand et doit être traité comme un moment de cadeaux distinct, sans le fondre dans Noël.",
+    "commercialOpportunity": "Calendriers de l'Avent, idées cadeaux à petit prix et DIY/pâtisserie forment l'espace libre le plus clair pour ALDI : les concours de calendriers beauté et de grandes marques dominent la portée, mais laissent la voie ouverte à une proposition abordable et familiale autour de l'Avent, de la pâtisserie et des idées cadeaux. Avec le Black Friday désormais intégré à la conversation, un message « abondance festive à petit prix » tombe particulièrement à point, et la mécanique du concours reste le format le plus efficace en engagement sur le marché."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Concours et giveaways de Noël (calendriers de l'Avent et cadeaux à gagner)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - Black Friday overlap",
+      "timelineDetails": "Dominant parmi les contenus les plus visibles ; le volume de concours augmente dès début novembre et s'intensifie pendant la fenêtre du Black Friday du 24 au 27 novembre (pic le 27 novembre, 7 138 mentions), les marques combinant concours et réductions avant décembre."
+     },
+     "summary": {
+      "description": "De loin le type de contenu à plus forte portée sur la période : des posts de concours (« concours » / « giveaway ») portés par des marques et des créateurs, la plupart offrant des calendriers de l'Avent, des coffrets cadeaux ou des lots de grande valeur, avec une mécanique s'abonner / liker / taguer / republier et des tirages au sort concentrés entre le 23 novembre et le 10 décembre. Les marques beauté, alimentation, jouets et maison dominent, et beaucoup associent désormais le concours à un code promo Black Friday explicite.",
+      "languageBreakdown": {
+       "dutchFlanders": "Plus discret en néerlandais mais présent via kerstcadeau et des concours autour de l'Avent ; la participation flamande reprend la même mécanique qu'en français.",
+       "frenchWallonia": "Le moteur du thème : « concours », « jeu concours », « calendrier de l'avent à gagner » reviennent dans presque tous les posts les plus visibles."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Le format au meilleur rendement et au coût le plus faible du marché. Un simple concours ALDI autour d'un calendrier de l'Avent ou d'un panier festif, avec mécanique « tague un ami », éventuellement relié à un message prix Black Friday, surferait sur une vague d'engagement déjà éprouvée et développerait une audience propre avant décembre.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "« Gagne ton calendrier de l'Avent ALDI / Win jouw ALDI-adventskalender » : un concours axé sur le prix, qui oppose une abondance festive accessible aux lots premium des autres.",
+       "keyPillars": [
+        "Mécanique « tague un ami »",
+        "Calendrier de l'Avent ou panier festif à gagner",
+        "Lien avec le prix du Black Friday",
+        "Exécution bilingue FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "yanissaxoxo",
+       "authorName": "Yanissa 💖",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1492614,
+       "language": "fr",
+       "postDate": "2026-11-18",
+       "contentFormat": "Image post",
+       "postText": "🎄🎁 NOËL AVANT L'HEURE !! ❤️\n\nAvec @allianz_france, on a décidé de vous gâter comme jamais ! 😭🎅🏽\n\n5 CADEAUX INCROYABLES À GAGNER :\n\n📱 iPhone 18 Pro Max + AirPods 5\n\n💻 MacBook Air\n\n✨ Dyson V12 Detect Slim\n\n💇🏽♀️ Shark Glam Multi-Styler\n\n💄 Carte cadeau Sephora de 400 €",
+       "translationEn": "🎄🎁 CHRISTMAS EARLY!! ❤️ With @allianz_france we decided to spoil you like never before! 5 INCREDIBLE GIFTS TO WIN: iPhone 18 Pro Max + AirPods 5, MacBook Air, Dyson V12 Detect Slim, Shark Glam Multi-Styler, 400 EUR Sephora gift card.",
+       "engagement": {
+        "likes": 34247,
+        "comments": 70651,
+        "shares": null,
+        "views": null,
+        "total": 70651
+       },
+       "url": "https://www.instagram.com/p/Df4-bOggmJp/",
+       "whyItMatters": "Le post le plus engageant de la période : la preuve que le registre « Noël avant l'heure » des concours génère le plus de commentaires. Une version ALDI avec un panier à petit prix pourrait reprendre la même mécanique pour une fraction du coût des lots.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556316,
+       "language": "fr",
+       "postDate": "2026-11-23",
+       "contentFormat": "Reel",
+       "postText": "CONCOURS D'UNE VALEUR DE 900€ 🎁\n\nÀ gagner: un aspirateur robot Roborock Qrevo Edge 2 😍\n\nPour participer, c'est très simple :\n\n1. Liker cette publication\n2. S'abonner à @roborockfr et @madroledefamille\n3. Inviter des amis en commentaire (1 commentaire = 1 chance supplémentaire 🍀)",
+       "translationEn": "GIVEAWAY WORTH 900 EUR. To win: a Roborock Qrevo Edge 2 robot vacuum. To enter: 1. Like this post 2. Follow @roborockfr and @madroledefamille 3. Invite friends in the comments (1 comment = 1 extra chance). The post also flags a Black Friday 420 EUR discount plus a 5% code.",
+       "engagement": {
+        "likes": 19185,
+        "comments": 16541,
+        "shares": null,
+        "views": null,
+        "total": 16541
+       },
+       "url": "https://www.instagram.com/reel/DgGI-9PiTBG/",
+       "whyItMatters": "Un concours type « Black Friday rencontre Noël » : lot de grande valeur et code promo explicite, clôture le 30 novembre. Montre l'association réduction plus concours qu'ALDI peut reproduire à moindre coût avec un panier festif.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Concours &\ngiveaways"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Calendriers de l'Avent (calendrier de l'Avent / adventskalender)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - pre-1-December surge",
+      "timelineDetails": "« calendrier de l'avent » totalise environ 4 550 mentions comme sujet et environ 3 130 utilisations en hashtag ; la dynamique culmine dans les derniers jours avant l'ouverture des calendriers le 1er décembre, avec une urgence « derniers / dernière chance » explicite dans les posts les plus visibles."
+     },
+     "summary": {
+      "description": "Les calendriers de l'Avent sont le produit phare de la saison : les calendriers beauté, gourmands et pour enfants alimentent à la fois les concours et les révélations spontanées de leur contenu, aux côtés de nombreux contenus de calendriers DIY. L'urgence « dernière chance / derniers stocks » est explicite dans plusieurs posts très visibles à l'approche de l'ouverture du 1er décembre.",
+      "languageBreakdown": {
+       "dutchFlanders": "Présent via adventskalender et kerstcadeau ; un intérêt flamand plus discret mais réel pour les calendriers gourmands et pour enfants.",
+       "frenchWallonia": "Très fort : « calendrier de l'avent » figure parmi les 8 premiers sujets et revient dans presque tous les concours à forte portée."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Le produit phare de la catégorie. La gamme abordable de calendriers de l'Avent d'ALDI (alimentation, enfants, beauté) est une réponse directe et appropriable à un marché dominé par des calendriers premium coûteux : un espace prix évident, pile au moment de l'ouverture du 1er décembre.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook",
+        "TikTok"
+       ],
+       "creativeConcept": "« Ouvre le calendrier de l'Avent ALDI » : une série de révélations quotidiennes axée sur le rapport qualité-prix, en FR/NL, avec un angle enfants et famille qui se distingue des calendriers beauté premium.",
+       "keyPillars": [
+        "Révélation quotidienne / compte à rebours jusqu'au 1er décembre",
+        "Contraste petit prix vs premium",
+        "Calendriers famille et enfants",
+        "Bilingue FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556877,
+       "language": "fr",
+       "postDate": "2026-11-27",
+       "contentFormat": "Reel",
+       "postText": "MÉGA CONCOURS KINDER 🎁\n\n𝘔̀ 𝘌𝘈𝘌𝘕𝘌𝙛 : Une énorme boule à neige KINDER avec à l'intérieur…\n🎄 Deux calendriers de l'Avent Kinder\n🍫 Des Kinder Mini Friends Lait\n🎁 Des Kinder Surprise Noël\n🎅🏼 Un Père Noël en chocolat Kinder",
+       "translationEn": "MEGA KINDER GIVEAWAY. TO WIN: a huge KINDER snow globe containing... two Kinder Advent Calendars, Kinder Mini Friends Milk, Kinder Surprise Christmas, a Kinder chocolate Santa. Follow @kinderfr and @madroledefamille; ends Friday 4 December.",
+       "engagement": {
+        "likes": 6099,
+        "comments": 7227,
+        "shares": null,
+        "views": null,
+        "total": 7227
+       },
+       "url": "https://www.instagram.com/reel/DgQY3DXMn7y/",
+       "whyItMatters": "Un concours de calendriers de l'Avent alimentaires et familiaux par une grande marque de grande consommation : exactement le positionnement Avent abordable et tourné vers les cadeaux en famille qu'ALDI peut s'approprier avec ses calendriers alimentaires en marque propre.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "choose_app",
+       "authorName": "Choose",
+       "authorType": "Brand",
+       "authorFollowers": 418512,
+       "language": "fr",
+       "postDate": "2026-11-14",
+       "contentFormat": "Reel",
+       "postText": "[CONCOURS] C'est votre ultime chance d'attraper le tout dernier Calendrier de l'Avent Kids 🧳 24 marques, 24 surprises d'une valeur de 280€, de quoi émerveiller les petits de 3 à 8 ans en attendant Noël.",
+       "translationEn": "[GIVEAWAY] It's your last chance to grab the very last Kids Advent Calendar. 24 brands, 24 surprises worth 280 EUR, to delight little ones aged 3 to 8 while waiting for Christmas.",
+       "engagement": {
+        "likes": 2052,
+        "comments": 2789,
+        "shares": null,
+        "views": null,
+        "total": 2789
+       },
+       "url": "https://www.instagram.com/reel/Dft2t9ftQyZ/",
+       "whyItMatters": "Un calendrier de l'Avent pour enfants présenté sous l'angle de l'urgence « dernière chance » et du plaisir en famille : précisément le positionnement prix et famille qu'ALDI peut occuper face aux calendriers beauté premium.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Calendriers\nde l'Avent"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, cadeaux faits main et pâtisserie festive",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "« faitmain » (1 919), « artisanat » (1 208), les hashtags diychristmas et upcycling et un flux croissant de pâtisserie festive entretiennent un contenu régulier entre bricolage et cuisine sur toute la période, qui s'intensifie la dernière semaine à l'approche du 1er décembre."
+     },
+     "summary": {
+      "description": "Une économie chaleureuse et authentique du fait maison : calendriers de l'Avent DIY, tutoriels de cadeaux faits main, projets d'upcycling et, de plus en plus la dernière semaine, pâtisserie festive (biscuits de Noël, brioche). Ces posts suscitent une forte résonance émotionnelle autour du temps et de l'effort offerts, avec une tonalité durable et « en famille ».",
+      "languageBreakdown": {
+       "dutchFlanders": "Présent via knutselen, kerst-DIY et kerstbaksels ; une audience de créateurs et de pâtissiers plus restreinte mais engagée.",
+       "frenchWallonia": "En tête avec « fait main », « artisanat », les calendriers de l'Avent DIY et les recettes de pâtisserie festive (biscuits de Noël, brioche)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Associe ALDI à une fête abordable, concrète et familiale. Les ingrédients de pâtisserie, les fournitures de bricolage et la déco ALDI peuvent être présentés comme la boîte à outils d'un Noël fait maison : un message prix et valeurs à fort attrait saisonnier.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "« Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI » : des tutoriels de calendriers de l'Avent DIY, de cadeaux faits maison et de pâtisserie festive avec des fournitures ALDI abordables.",
+       "keyPillars": [
+        "Calendrier de l'Avent DIY",
+        "Pâtisserie festive (biscuits / brioche)",
+        "Cadeaux faits maison et upcyclés",
+        "Boîte à outils de fournitures à petit prix"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "Une méga-créatrice pâtisserie qui associe les biscuits de Noël aux moments en famille : exactement le terrain de la pâtisserie festive abordable que la gamme d'ingrédients ALDI peut occuper, avec une mécanique de partage de recette qui génère des commentaires.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "flavie_peartree",
+       "authorName": "Flavie Poirier DIY I DECO I UPCYCLING",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 797499,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Direct dans mon TOP 3 des calendriers que j'ai créé !!! \n\nLe calendrier de l'avent chez moi c'est sacré, ma maman en met même un (celui qu'on avait quand on était petits) lorsque l'on retourne à la maison fin décembre 🥹❤️ Et je crois que c'est le DIY de Noël que j'attends (et vous aussi) avec le plus d'impatience chaque année 🥰 !",
+       "translationEn": "Straight into my TOP 3 of the calendars I've created!!! The advent calendar is sacred at home - my mum even puts out the one we had as kids when we go home in late December. And I think it's the Christmas DIY I (and you) look forward to most every year!",
+       "engagement": {
+        "likes": 15746,
+        "comments": 1154,
+        "shares": null,
+        "views": null,
+        "total": 1154
+       },
+       "url": "https://www.instagram.com/reel/DgVeUQZRGWk/",
+       "whyItMatters": "Une révélation de calendrier de l'Avent DIY très likée, empreinte de nostalgie familiale : le registre émotionnel du fait maison qu'ALDI peut exploiter avec des fournitures de bricolage et de déco abordables.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "DIY &\npâtisserie"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Décoration festive, sapins et marchés de Noël",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up",
+      "timelineDetails": "« marché de noël » (environ 8 970 mentions comme sujet), « sapin » (environ 13 960 mots-clés) et kerstdecoratie, kerstsfeer et kerstboom maintiennent un volume élevé ; le débat sur le sapin des Galeries Lafayette a suscité un engagement d'opinion à la mi-novembre et les contenus de révélation de sapins ont progressé jusqu'à fin novembre."
+     },
+     "summary": {
+      "description": "La déco et l'ambiance sont un pilier central : révélations de sapins, astuces de décoration, contenus d'ambiance « kerstsfeer » et attente des marchés de Noël (« marché de noël » figure désormais parmi les 2 premiers sujets). Un débat viral autour du sapin en carton kraft des Galeries Lafayette montre que la déco peut aussi générer une viralité d'opinion.",
+      "languageBreakdown": {
+       "dutchFlanders": "Un solide pôle déco en néerlandais : kerstdecoratie, kerstsfeer, kerstboom et kerstmarkt figurent parmi les principaux termes en néerlandais.",
+       "frenchWallonia": "En tête sur sapin, décoration, marché de noël et l'ambiance « magie de Noël »."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "La déco est une catégorie à fort volume, très visuelle et facile à acheter. La gamme déco et sapins abordable d'ALDI peut se positionner sur « créer la magie à petit prix », avec un angle astuces sans perçage, adaptées aux locataires, qui performe déjà très bien.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "« La magie de Noël à petit prix / Kerstsfeer voor minder » : mise en scène déco abordable et astuces de décoration sans perçage, en FR/NL.",
+       "keyPillars": [
+        "Mise en scène déco abordable",
+        "Astuces sans perçage, adaptées aux locataires",
+        "Sapin et ambiance",
+        "Bilingue FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "L'astuce déco sans perçage d'une nano-créatrice a récolté 96k likes : une efficacité d'engagement énorme. Les astuces déco à petit prix, adaptées aux locataires, sont un format éprouvé et très partageable pour la gamme déco à petit prix d'ALDI.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "justinewdm",
+       "authorName": "JUSTINE WDM |",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 364133,
+       "language": "fr",
+       "postDate": "2026-11-24",
+       "contentFormat": "Reel",
+       "postText": "It's tiiiiiime 🎄 Alors comment vous trouvez l'abri des brebis en mode Noël ? 🥹",
+       "translationEn": "It's tiiiiiime 🎄 So what do you think of 'l'abri des brebis' in full Christmas mode?",
+       "engagement": {
+        "likes": 27906,
+        "comments": 2164,
+        "shares": null,
+        "views": null,
+        "total": 2164
+       },
+       "url": "https://www.instagram.com/reel/DgIe3_yNWsU/",
+       "whyItMatters": "Une révélation de maison décorée très likée (« en mode Noël ») : montre le format aspirationnel de transformation déco qui génère une portée passive, transposable à la mise en scène de la déco à petit prix d'ALDI.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Déco &\nmarchés"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "D'ici au 1er décembre : surfer sur le passage du Black Friday à Noël avec des teasers sur les calendriers de l'Avent et les idées cadeaux à petit prix, ainsi qu'un concours « tague un ami », clôturé autour de l'ouverture des calendriers le 1er décembre, tant que la dynamique des concours est à son pic.",
+     "sinterklaasPause": "Du 1er au 6 décembre : en Flandre, réorienter les messages vers les cadeaux de Sinterklaas (Saint-Nicolas) et alléger la vente de Noël appuyée en néerlandais ; garder une présence festive plus légère en Wallonie et à Bruxelles, où Saint-Nicolas est moins central.",
+     "peakCampaign": "Du 7 au 24 décembre : pleine poussée festive, avec la déco « magie à petit prix », les cadeaux faits maison et DIY, la pâtisserie festive et les idées cadeaux de dernière minute à petit prix, en montée en puissance jusqu'à Noël."
+    },
+    "keyContentPillars": [
+     "Calendriers de l'Avent à petit prix (révélations quotidiennes)",
+     "Concours festif « tague un ami » (lien avec le Black Friday)",
+     "Pâtisserie festive et cadeaux faits maison",
+     "Astuces déco sans perçage et à petit prix",
+     "Exécution bilingue FR/NL"
+    ],
+    "regionalStrategy": {
+     "flanders": "Respecter Sinterklaas (6 décembre) comme un pic de cadeaux distinct ; axer les contenus néerlandophones sur kerstsfeer, kerstdecoratie et kerstmarkt, et réserver la montée vers Noël pour après le 6 décembre.",
+     "walloniaBrussels": "Priorité au francophone, moteur du volume : miser sur calendrier de l'avent, concours, cadeaux, pâtisserie et « magie de Noël », avec une activité festive continue d'ici au 24 décembre."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Le sentiment n'a pas été mesuré séparément pour cette analyse ; l'humeur est déduite qualitativement du registre dominant « magie de Noël », concours et Black Friday dans les contenus les plus visibles. Indicatif, pas un chiffre précis de sentiment net.",
+    "topContentCaveat": "Les contenus les plus visibles sont classés par visibilité et fortement marqués par la France au sein du flux francophone ; plusieurs posts en tête sont des concours destinés au marché français plutôt que spécifiquement belges. À lire comme un signal indicatif des formats créatifs présents sur le marché, pas comme un échantillon purement belge.",
+    "tiktokCaveat": "Le volume TikTok est très faible (1 147 mentions, moins de 1 %), une caractéristique connue de ce flux ; les thèmes TikTok sont déduits du schéma multiplateforme et non d'un échantillon autonome solide.",
+    "geoCaveat": "La répartition d'environ 79/21 entre français et néerlandais est une caractéristique attendue et validée de ce flux, pas une erreur de données ; le signal flamand est réellement plus faible et doit être lu comme indicatif.",
+    "baselineCaveat": "Aucune référence de la période précédente n'a été extraite pour cette analyse ; la tendance de volume est lue à partir de la série quotidienne de la période (en hausse jusqu'à un pic de 7 138 le 27 novembre, jour du Black Friday). Le dernier jour (30 novembre) est un jour partiel en bordure de la fenêtre glissante et sous-compte les mentions : il ne s'agit pas d'un trou d'ingestion."
+   },
+   "headlineStats": [
+    {
+     "value": "7 138",
+     "label": "Mentions par jour au pic, 27 nov. (Black Friday)"
+    },
+    {
+     "value": "80,0k",
+     "label": "Mentions sur Instagram, plateforme en tête"
+    },
+    {
+     "value": "72,3k",
+     "label": "Mentions Facebook, presque au niveau d'Instagram"
+    },
+    {
+     "value": "79 / 21",
+     "label": "Répartition FR / NL en %, indicative"
+    }
+   ]
+  },
+  "nl": {
+   "meta": {
+    "reportTitle": "Analyse van vroege kerstsignalen – België (laatste 4 weken, alle platformen incl. TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-11-30",
+    "timeframe": "Dinsdag 3 november 2026 → maandag 30 november 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 153357,
+    "platformMix": {
+     "instagram": 79992,
+     "facebook": 72267,
+     "tiktok": 1147
+    },
+    "languageMix": {
+     "fr": 121056,
+     "nl": 32301
+    }
+   },
+   "executiveSummary": {
+    "overview": "Over de voortschrijdende vier weken tot 30 november bereikte het Belgische gesprek over een vroege kerst zo'n 153.400 vermeldingen, met een gestage stijging tot een piek van 7.138 vermeldingen op 27 november, aangewakkerd door de overlap tussen Black Friday en kerstcadeaus. Het dagvolume bleef in de tweede helft van de periode stevig tussen 5.000 en 7.100 per dag. Instagram leidt het gesprek (80,0k), Facebook zit er nu bijna op gelijke hoogte (72,3k) en TikTok blijft een dun reepje (1.147), zoals verwacht voor deze feed. Vier thema's domineren: kerstwinacties en concours (de grootste motor achter de meest zichtbare content), adventskalenders, DIY, handgemaakt en feestelijk bakken, en feestelijke decoratie, kerstbomen en kerstmarkten.",
+    "dominantMood": "Vol verwachting, vrolijk en steeds meer gericht op koopjes: de insteek 'la magie de Noël' keert voortdurend terug, nu aangevuld met de 'bon plan'-urgentie van Black Friday. De sfeer is enthousiast en draait om cadeaus, gedreven door het zoeken naar cadeau-ideeën, onthullingen van adventskalenders, feestelijk bakken en deelname aan winacties, eerder dan door klachten.",
+    "culturalNuances": "De feed is sterk Franstalig (121k in het Frans tegenover 32k in het Nederlands, ongeveer 79/21), een bekend en goedgekeurd kenmerk. Franstalige content zet in op concours, calendrier de l'avent en magie de Noël; het Nederlandstalige volume draait rond kerst, kerstsfeer, kerstdecoratie, kerstmarkt en feestdagen. Sinterklaas (6 december) staat nu vlak voor de deur in de Vlaamse kalender en moet als een apart cadeaumoment behandeld worden, niet samengevoegd met kerst.",
+    "commercialOpportunity": "Adventskalenders, voordelige cadeau-ideeën en DIY/bakken vormen de duidelijkste open ruimte voor ALDI: winacties met kalenders van premium beauty- en andere merken domineren het bereik, maar laten ruimte voor een betaalbaar, gezinsgericht aanbod rond advent, bakken en cadeau-ideeën. Nu Black Friday deel uitmaakt van het gesprek, komt een voordelige boodschap 'feestelijke overvloed voor minder' bijzonder goed uit, en de winactie blijft het format met het hoogste engagementrendement op de markt."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Kerstwinacties en concours (adventskalenders en cadeaus als prijs)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - Black Friday overlap",
+      "timelineDetails": "Dominant in de meest zichtbare content; het volume aan winacties groeit vanaf begin november en neemt toe tijdens de Black Friday-periode van 24 tot 27 november (piekdag 27 november, 7.138 vermeldingen), terwijl merken winacties en kortingen combineren vóór december."
+     },
+     "summary": {
+      "description": "Veruit het contenttype met het grootste bereik in deze periode: winactieposts ('concours'/'giveaway') van merken en creators, meestal met adventskalenders, cadeaupakketten of dure prijzen als inzet, met een volg/like/tag/repost-mechaniek en trekkingen geconcentreerd tussen 23 november en 10 december. Beauty-, voedings-, speelgoed- en interieurmerken domineren, en veel van hen koppelen de winactie nu aan een expliciete Black Friday-kortingscode.",
+      "languageBreakdown": {
+       "dutchFlanders": "Kleiner in het Nederlands maar aanwezig via kerstcadeau en adventswinacties; de Vlaamse deelname volgt dezelfde mechaniek als in het Frans.",
+       "frenchWallonia": "De motor van het thema: 'concours', 'jeu concours' en 'calendrier de l'avent à gagner' keren terug in bijna elke toppost."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Het format met het hoogste rendement en de laagste kosten op de markt. Een eenvoudige ALDI-winactie rond een adventskalender of feestpakket met tag-een-vriend-mechaniek, eventueel gekoppeld aan een voordelige Black Friday-boodschap, zou meesurfen op een bewezen engagementgolf en eigen bereik opbouwen vóór december.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Gagne ton calendrier de l'Avent ALDI / Win jouw ALDI-adventskalender': een winactie die draait om waarde, en betaalbare feestelijke overvloed zet tegenover de premiumprijzen van anderen.",
+       "keyPillars": [
+        "Tag-een-vriend-mechaniek",
+        "Adventskalender of feestpakket als prijs",
+        "Koppeling met Black Friday-voordeel",
+        "Tweetalige uitvoering FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "yanissaxoxo",
+       "authorName": "Yanissa 💖",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1492614,
+       "language": "fr",
+       "postDate": "2026-11-18",
+       "contentFormat": "Image post",
+       "postText": "🎄🎁 NOËL AVANT L'HEURE !! ❤️\n\nAvec @allianz_france, on a décidé de vous gâter comme jamais ! 😭🎅🏽\n\n5 CADEAUX INCROYABLES À GAGNER :\n\n📱 iPhone 18 Pro Max + AirPods 5\n\n💻 MacBook Air\n\n✨ Dyson V12 Detect Slim\n\n💇🏽♀️ Shark Glam Multi-Styler\n\n💄 Carte cadeau Sephora de 400 €",
+       "translationEn": "🎄🎁 CHRISTMAS EARLY!! ❤️ With @allianz_france we decided to spoil you like never before! 5 INCREDIBLE GIFTS TO WIN: iPhone 18 Pro Max + AirPods 5, MacBook Air, Dyson V12 Detect Slim, Shark Glam Multi-Styler, 400 EUR Sephora gift card.",
+       "engagement": {
+        "likes": 34247,
+        "comments": 70651,
+        "shares": null,
+        "views": null,
+        "total": 70651
+       },
+       "url": "https://www.instagram.com/p/Df4-bOggmJp/",
+       "whyItMatters": "De post met het meeste engagement in deze periode: het bewijs dat de insteek 'Noël avant l'heure' bij winacties de meeste reacties oplevert. Een ALDI-versie met een voordelig feestpakket kan dezelfde mechaniek benutten voor een fractie van de prijskost.",
+       "translationLocal": "🎄🎁 KERST VÓÓR TIJD!! ❤️\n\nSamen met @allianz_france hebben we besloten je te verwennen als nooit tevoren! 😭🎅🏽\n\n5 ONGELOOFLIJKE CADEAUS TE WINNEN:\n\n📱 iPhone 18 Pro Max + AirPods 5\n\n💻 MacBook Air\n\n✨ Dyson V12 Detect Slim\n\n💇🏽♀️ Shark Glam Multi-Styler\n\n💄 Sephora-cadeaubon van 400 €"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556316,
+       "language": "fr",
+       "postDate": "2026-11-23",
+       "contentFormat": "Reel",
+       "postText": "CONCOURS D'UNE VALEUR DE 900€ 🎁\n\nÀ gagner: un aspirateur robot Roborock Qrevo Edge 2 😍\n\nPour participer, c'est très simple :\n\n1. Liker cette publication\n2. S'abonner à @roborockfr et @madroledefamille\n3. Inviter des amis en commentaire (1 commentaire = 1 chance supplémentaire 🍀)",
+       "translationEn": "GIVEAWAY WORTH 900 EUR. To win: a Roborock Qrevo Edge 2 robot vacuum. To enter: 1. Like this post 2. Follow @roborockfr and @madroledefamille 3. Invite friends in the comments (1 comment = 1 extra chance). The post also flags a Black Friday 420 EUR discount plus a 5% code.",
+       "engagement": {
+        "likes": 19185,
+        "comments": 16541,
+        "shares": null,
+        "views": null,
+        "total": 16541
+       },
+       "url": "https://www.instagram.com/reel/DgGI-9PiTBG/",
+       "whyItMatters": "Een schoolvoorbeeld van Black Friday ontmoet kerst: een dure prijs plus een expliciete kortingscode, afsluitend op 30 november. Toont de combinatie van korting en winactie die ALDI voordelig kan nadoen met een feestpakket.",
+       "translationLocal": "WINACTIE TER WAARDE VAN 900€ 🎁\n\nTe winnen: een Roborock Qrevo Edge 2-robotstofzuiger 😍\n\nMeedoen is heel eenvoudig:\n\n1. Like deze post\n2. Volg @roborockfr en @madroledefamille\n3. Nodig vrienden uit in de reacties (1 reactie = 1 extra kans 🍀)"
+      }
+     ],
+     "shortLabel": "Winacties &\nconcours"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Adventskalenders (calendrier de l'Avent / adventskalender)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - pre-1-December surge",
+      "timelineDetails": "'calendrier de l'avent' telt zo'n 4.550 vermeldingen als onderwerp en zo'n 3.130 hashtaggebruiken; de dynamiek piekt in de laatste dagen vóór de kalenders op 1 december opengaan, met expliciete 'laatste kans'-urgentie in de topposts."
+     },
+     "summary": {
+      "description": "Adventskalenders zijn hét product van het seizoen: beauty-, gourmet- en kinderkalenders voeden zowel winacties als spontane 'wat zit erin'-onthullingen, naast veel content over zelfgemaakte kalenders. De urgentie 'laatste kans / laatste voorraad' is expliciet in meerdere topposts naarmate de opening op 1 december nadert.",
+      "languageBreakdown": {
+       "dutchFlanders": "Aanwezig als adventskalender en kerstcadeau; rustiger, maar met oprechte Vlaamse interesse voor gourmet- en kinderkalenders.",
+       "frenchWallonia": "Zeer sterk: 'calendrier de l'avent' staat in de top 8 van onderwerpen en keert terug in bijna elke winactie met groot bereik."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Het sleutelproduct van de categorie. Het betaalbare adventskalenderaanbod van ALDI (voeding, kinderen, beauty) is een direct en eigen antwoord op een markt die gedomineerd wordt door dure premiumkalenders: een duidelijke prijskans, precies op het moment dat de kalenders op 1 december opengaan.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook",
+        "TikTok"
+       ],
+       "creativeConcept": "'Pak de ALDI-adventskalender uit': een reeks dagelijkse onthullingen met de nadruk op prijs-kwaliteit, in FR/NL, met een kinder- en gezinsinsteek die zich onderscheidt van de premium beautykalenders.",
+       "keyPillars": [
+        "Dagelijkse onthulling / aftellen tot 1 december",
+        "Voordelig tegenover premium",
+        "Gezins- en kinderkalenders",
+        "Tweetalig FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "madroledefamille",
+       "authorName": "ᴄᴀᴍɪʟʟᴇ 👩🏻",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 556877,
+       "language": "fr",
+       "postDate": "2026-11-27",
+       "contentFormat": "Reel",
+       "postText": "MÉGA CONCOURS KINDER 🎁\n\n𝘔̀ 𝘌𝘈𝘌𝘕𝘌𝙛 : Une énorme boule à neige KINDER avec à l'intérieur…\n🎄 Deux calendriers de l'Avent Kinder\n🍫 Des Kinder Mini Friends Lait\n🎁 Des Kinder Surprise Noël\n🎅🏼 Un Père Noël en chocolat Kinder",
+       "translationEn": "MEGA KINDER GIVEAWAY. TO WIN: a huge KINDER snow globe containing... two Kinder Advent Calendars, Kinder Mini Friends Milk, Kinder Surprise Christmas, a Kinder chocolate Santa. Follow @kinderfr and @madroledefamille; ends Friday 4 December.",
+       "engagement": {
+        "likes": 6099,
+        "comments": 7227,
+        "shares": null,
+        "views": null,
+        "total": 7227
+       },
+       "url": "https://www.instagram.com/reel/DgQY3DXMn7y/",
+       "whyItMatters": "Een winactie met gezinsgerichte voedingsadventskalenders van een groot FMCG-merk: precies de betaalbare adventspositionering rond gezinscadeaus die ALDI kan claimen met zijn eigen voedingskalenders.",
+       "translationLocal": "MEGA KINDER-WINACTIE 🎁\n\nTE WINNEN: een enorme KINDER-sneeuwbol met daarin…\n🎄 Twee Kinder-adventskalenders\n🍫 Kinder Mini Friends Melk\n🎁 Kinder Surprise Kerst\n🎅🏼 Een chocolade Kinder-kerstman"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "choose_app",
+       "authorName": "Choose",
+       "authorType": "Brand",
+       "authorFollowers": 418512,
+       "language": "fr",
+       "postDate": "2026-11-14",
+       "contentFormat": "Reel",
+       "postText": "[CONCOURS] C'est votre ultime chance d'attraper le tout dernier Calendrier de l'Avent Kids 🧳 24 marques, 24 surprises d'une valeur de 280€, de quoi émerveiller les petits de 3 à 8 ans en attendant Noël.",
+       "translationEn": "[GIVEAWAY] It's your last chance to grab the very last Kids Advent Calendar. 24 brands, 24 surprises worth 280 EUR, to delight little ones aged 3 to 8 while waiting for Christmas.",
+       "engagement": {
+        "likes": 2052,
+        "comments": 2789,
+        "shares": null,
+        "views": null,
+        "total": 2789
+       },
+       "url": "https://www.instagram.com/reel/Dft2t9ftQyZ/",
+       "whyItMatters": "Een adventskalender voor kinderen, gebracht met 'laatste kans'-urgentie en gezinsplezier: precies de voordelige gezinspositionering die ALDI kan innemen tegenover de premium beautykalenders.",
+       "translationLocal": "[WINACTIE] Dit is je allerlaatste kans om de allerlaatste Adventskalender Kids te bemachtigen 🧳 24 merken, 24 verrassingen ter waarde van 280€, om de kleintjes van 3 tot 8 jaar te laten genieten in afwachting van kerst."
+      }
+     ],
+     "shortLabel": "Advents-\nkalenders"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, handgemaakte cadeaus en feestelijk bakken",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "'faitmain' (1.919), 'artisanat' (1.208), de hashtags diychristmas en upcycling en een groeiende stroom feestelijke bakcontent zorgen de hele periode voor constante knutsel- en keukencontent, die in de laatste week toeneemt naarmate 1 december nadert."
+     },
+     "summary": {
+      "description": "Een warme, authentieke zelfmaakeconomie: zelfgemaakte adventskalenders, tutorials voor handgemaakte cadeaus, upcyclingprojecten en, in de laatste week steeds vaker, feestelijk bakken (kerstkoekjes, brioche). Deze posts raken een sterke emotionele snaar rond tijd en moeite geven, met een duurzame en 'samen met het gezin'-insteek.",
+      "languageBreakdown": {
+       "dutchFlanders": "Aanwezig via knutselen, kerst-DIY en kerstbaksels; een kleiner maar betrokken publiek van makers en bakkers.",
+       "frenchWallonia": "Voorop met 'fait main', 'artisanat', zelfgemaakte adventskalenders en recepten voor feestelijk bakwerk (biscuits de Noël, brioche)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Verbindt ALDI met een betaalbaar, praktisch en gezinsgericht feest. Bakingrediënten, knutselmateriaal en decoratie van ALDI kunnen gepositioneerd worden als de gereedschapskist voor een zelfgemaakte kerst: een boodschap over prijs en waarden met sterke seizoensaantrekkingskracht.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "'Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI': tutorials voor zelfgemaakte adventskalenders, zelfgemaakte cadeaus en feestelijk bakken met betaalbare ALDI-benodigdheden.",
+       "keyPillars": [
+        "Zelfgemaakte adventskalender",
+        "Feestelijk bakken (koekjes / brioche)",
+        "Zelfgemaakte en upcycled cadeaus",
+        "Voordelige gereedschapskist met benodigdheden"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "Een megacreator rond bakken die kerstkoekjes koppelt aan samenzijn met het gezin: precies het terrein van betaalbaar feestelijk bakken dat het ingrediëntenaanbod van ALDI kan claimen, met een recept-deelmechaniek die reacties oplevert.",
+       "translationLocal": "De zuurstokkoekjes voor kerst 🎄 \nMama, ik heb het vliegtuig gemist… maar zeker niet het vieruurtje! 💌 Reageer met NOËL en ik stuur je het recept meteen in een privébericht! \nMakkelijk te maken, heerlijk krokant en perfect voor een bakmoment met het gezin voor een goede kerstfilm!"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "flavie_peartree",
+       "authorName": "Flavie Poirier DIY I DECO I UPCYCLING",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 797499,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Direct dans mon TOP 3 des calendriers que j'ai créé !!! \n\nLe calendrier de l'avent chez moi c'est sacré, ma maman en met même un (celui qu'on avait quand on était petits) lorsque l'on retourne à la maison fin décembre 🥹❤️ Et je crois que c'est le DIY de Noël que j'attends (et vous aussi) avec le plus d'impatience chaque année 🥰 !",
+       "translationEn": "Straight into my TOP 3 of the calendars I've created!!! The advent calendar is sacred at home - my mum even puts out the one we had as kids when we go home in late December. And I think it's the Christmas DIY I (and you) look forward to most every year!",
+       "engagement": {
+        "likes": 15746,
+        "comments": 1154,
+        "shares": null,
+        "views": null,
+        "total": 1154
+       },
+       "url": "https://www.instagram.com/reel/DgVeUQZRGWk/",
+       "whyItMatters": "Een veelgelikete onthulling van een zelfgemaakte adventskalender, gehuld in gezinsnostalgie: de emotionele, zelfgemaakte insteek die ALDI kan benutten met betaalbaar knutsel- en decoratiemateriaal.",
+       "translationLocal": "Meteen in mijn TOP 3 van de kalenders die ik gemaakt heb!!! \n\nDe adventskalender is bij ons heilig, mijn mama hangt er zelfs een op (die we hadden toen we klein waren) als we eind december naar huis gaan 🥹❤️ En ik denk dat het de kerst-DIY is waar ik (en jullie ook) elk jaar het meest naar uitkijk 🥰!"
+      }
+     ],
+     "shortLabel": "DIY &\nbakken"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Feestelijke decoratie, kerstbomen en kerstmarkten",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up",
+      "timelineDetails": "'marché de noël' (zo'n 8.970 vermeldingen als onderwerp), 'sapin' (zo'n 13.960 trefwoorden) en kerstdecoratie, kerstsfeer en kerstboom houden het volume hoog; het debat over de kerstboom van Galeries Lafayette zorgde half november voor opiniegedreven engagement, en content met onthullingen van kerstbomen nam toe tot eind november."
+     },
+     "summary": {
+      "description": "Decoratie en sfeer zijn een kernpijler: onthullingen van kerstbomen, decoratietips, 'kerstsfeer'-content en uitkijken naar de kerstmarkten ('marché de noël' staat nu in de top 2 van onderwerpen). Een viraal debat over de kerstboom van karton/kraftpapier van Galeries Lafayette toont dat decoratie ook opiniegedreven viraliteit kan opleveren.",
+      "languageBreakdown": {
+       "dutchFlanders": "Sterke Nederlandstalige decoratiecluster: kerstdecoratie, kerstsfeer, kerstboom en kerstmarkt behoren tot de belangrijkste Nederlandse termen.",
+       "frenchWallonia": "Voorop met sapin, décoration, marché de noël en de sfeer van 'magie de Noël'."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Decoratie is een categorie met veel volume, die visueel sterk is en makkelijk tot aankoop leidt. Het betaalbare decoratie- en kerstboomaanbod van ALDI kan gepositioneerd worden rond 'de magie creëren voor minder', met een insteek van tips zonder boren, handig voor huurders, die nu al sterk presteert.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'La magie de Noël à petit prix / Kerstsfeer voor minder': betaalbare decoratiestyling en decoratietips zonder boren, in FR/NL.",
+       "keyPillars": [
+        "Betaalbare decoratiestyling",
+        "Tips zonder boren, handig voor huurders",
+        "Kerstboom en sfeer",
+        "Tweetalig FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "De decoratietip zonder boren van een nanocreator haalde 96k likes: een enorm engagementrendement. Betaalbare decoratietips die handig zijn voor huurders zijn een bewezen en zeer deelbaar format voor het voordelige decoratieaanbod van ALDI.",
+       "translationLocal": "🎄✨ De kerstdecoratietip die je absoluut moet kennen!\n\nMooie slingers ophangen zonder gaten in de muur te maken? Het kan! 😍\n\nEen eenvoudige gordijnroede zonder boren, een paar slingers en klaar is kees! Elegante kerstdecoratie, makkelijk te installeren en zonder de muren te beschadigen. 🤎"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "justinewdm",
+       "authorName": "JUSTINE WDM |",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 364133,
+       "language": "fr",
+       "postDate": "2026-11-24",
+       "contentFormat": "Reel",
+       "postText": "It's tiiiiiime 🎄 Alors comment vous trouvez l'abri des brebis en mode Noël ? 🥹",
+       "translationEn": "It's tiiiiiime 🎄 So what do you think of 'l'abri des brebis' in full Christmas mode?",
+       "engagement": {
+        "likes": 27906,
+        "comments": 2164,
+        "shares": null,
+        "views": null,
+        "total": 2164
+       },
+       "url": "https://www.instagram.com/reel/DgIe3_yNWsU/",
+       "whyItMatters": "Een veelgelikete onthulling van een feestelijk ingericht huis ('in kerstmodus'): toont het aspirationele format van een decoratietransformatie dat passief bereik oplevert, toepasbaar op voordelige decoratiestyling van ALDI.",
+       "translationLocal": "It's tiiiiiime 🎄 Dus, wat vinden jullie van 'l'abri des brebis' in kerstmodus? 🥹"
+      }
+     ],
+     "shortLabel": "Decoratie &\nmarkten"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "Van nu tot 1 december: speel in op de overgang van Black Friday naar kerst met teasers rond voordelige adventskalenders en cadeau-ideeën plus een tag-een-vriend-winactie, die afsluit rond de opening van de kalenders op 1 december, nu de dynamiek van winacties op haar piek zit.",
+     "sinterklaasPause": "1 tot 6 december: stuur in Vlaanderen de boodschap bij richting Sinterklaascadeaus en verminder de harde kerstverkoop in het Nederlands; behoud een lichtere feestelijke aanwezigheid in Wallonië en Brussel, waar Saint-Nicolas minder centraal staat.",
+     "peakCampaign": "7 tot 24 december: volle feestelijke push, met decoratie 'magie à petit prix', zelfgemaakte en DIY-cadeaus, feestelijk bakken en voordelige last-minute cadeau-ideeën, opbouwend tot aan kerst."
+    },
+    "keyContentPillars": [
+     "Voordelige adventskalenders (dagelijkse onthullingen)",
+     "Feestelijke tag-een-vriend-winactie (koppeling met Black Friday)",
+     "Feestelijk bakken en zelfgemaakte cadeaus",
+     "Voordelige decoratietips zonder boren",
+     "Tweetalige uitvoering FR/NL"
+    ],
+    "regionalStrategy": {
+     "flanders": "Respecteer Sinterklaas (6 december) als een apart cadeaumoment; laat Nederlandstalige content inzetten op kerstsfeer, kerstdecoratie en kerstmarkt, en bewaar de opbouw naar kerst voor na 6 december.",
+     "walloniaBrussels": "Franstalig eerst, de motor van het volume: zet in op calendrier de l'avent, concours, cadeaux, bakken en 'magie de Noël', met doorlopende feestelijke activiteit van nu tot 24 december."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Het sentiment werd in deze analyse niet apart gescoord; de sfeer is kwalitatief afgeleid uit de dominante insteek rond 'magie de Noël', winacties en Black Friday in de topcontent. Indicatief, geen precies netto sentimentcijfer.",
+    "topContentCaveat": "De topcontent is gerangschikt op zichtbaarheid en sterk Frans gekleurd binnen de Franstalige feed; meerdere topposts zijn winacties voor de Franse markt en niet specifiek Belgisch. Lees dit als een indicatief signaal van creatieve formats op de markt, niet als een louter Belgische steekproef.",
+    "tiktokCaveat": "Het TikTok-volume is erg klein (1.147 vermeldingen, minder dan 1%), een bekend kenmerk van deze feed; TikTok-thema's zijn afgeleid uit het crossplatformpatroon en niet uit een robuuste afzonderlijke steekproef.",
+    "geoCaveat": "De verdeling van ongeveer 79/21 tussen Frans en Nederlands is een verwacht en goedgekeurd kenmerk van deze feed en geen datafout; het Vlaamse signaal is echt zwakker en moet als indicatief gelezen worden.",
+    "baselineCaveat": "Voor deze analyse werd geen referentie van de vorige periode opgehaald; de volumetrend is afgeleid uit de dagelijkse reeks binnen de periode (stijgend tot een piek van 7.138 op 27 november, Black Friday). De laatste dag (30 november) is een onvolledige dag aan de rand van het voortschrijdende venster en telt te weinig vermeldingen: dit is geen gat in de dataverwerking."
+   },
+   "headlineStats": [
+    {
+     "value": "7.138",
+     "label": "Vermeldingen per dag op de piek, 27 nov."
+    },
+    {
+     "value": "80,0k",
+     "label": "Vermeldingen op Instagram, het grootste platform"
+    },
+    {
+     "value": "72,3k",
+     "label": "Facebook-vermeldingen, bijna gelijk met Instagram"
+    },
+    {
+     "value": "79 / 21",
+     "label": "Verdeling FR / NL in %, indicatief"
+    }
+   ]
+  }
+ }
+}
