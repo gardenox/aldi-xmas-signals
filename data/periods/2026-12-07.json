@@ -1,0 +1,1231 @@
+{
+ "id": "2026-12-07",
+ "start": "2026-11-10",
+ "end": "2026-12-07",
+ "analysisDate": "2026-12-07",
+ "netSentiment": null,
+ "addedAt": "2026-12-07T10:48:32.701Z",
+ "reports": {
+  "en": {
+   "meta": {
+    "reportTitle": "Early Christmas Signals Analysis - Belgium (Last 4 Weeks, all platforms incl. TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-12-07",
+    "timeframe": "Tuesday 10 November 2026 → Monday 7 December 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 195637,
+    "platformMix": {
+     "instagram": 94390,
+     "facebook": 99722,
+     "tiktok": 1585
+    },
+    "languageMix": {
+     "fr": 154869,
+     "nl": 40768
+    }
+   },
+   "executiveSummary": {
+    "overview": "Over the rolling four weeks to 7 December, Belgian early-Christmas discourse surged to ~195,600 mentions, with a decisive step-change on 1 December: daily volume jumped from ~8,900 (30 Nov) to a 13,633 window peak (1 Dec) as advent calendars opened, then held a 9,000-11,500/day plateau through early December. Facebook (99.7k) has now overtaken Instagram (94.4k); TikTok remains a thin sliver (1,585) as expected for this feed. The season has shifted from anticipation into active celebration, led by daily advent-calendar giveaway series, Christmas markets & decor, DIY/baking, and gift-idea discovery.",
+    "dominantMood": "Festive, generous and in full swing - 'la magie de Noël' is now lived rather than awaited. The 1 December advent opening unleashed a wave of daily 'Jour 1/2/3...' giveaway series and market/decor reveals; mood is warm, family-centred and participatory, with 'tirage au sort' now a top-20 topic.",
+    "culturalNuances": "The feed skews heavily Francophone (fr 155k vs nl 41k, ~79/21), a known, signed-off characteristic. French content leads on calendrier de l'avent/concours/magie de Noël; Dutch volume centres on kerst, kerstsfeer, kerstboom, kerstmarkt and feestdagen. With Sinterklaas (6 Dec) just passed, Flanders now transitions fully into the Christmas run-in - the moment to shift NL messaging from Sinterklaas gifting to kerst.",
+    "commercialOpportunity": "The daily advent-calendar giveaway series is the defining, most engagement-efficient format in-market right now - a multi-day 'countdown' mechanic ALDI can run affordably. Value advent calendars, festive baking and value decor remain clear white space against the premium-prize crowd, and the post-Sinterklaas window is the prime moment to scale the Flemish Christmas push."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Daily advent-calendar giveaway series (Jour 1/2/3...)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - 1 December surge",
+      "timelineDetails": "The defining driver of the window: volume steps up sharply on 1 Dec (13,633, the peak) as brands launch daily 'Jour X' advent-calendar giveaway series; 'calendrier de l'avent' (~9,290 topic) and 'tirage au sort' (~3,970 topic) both climb into the top-20."
+     },
+     "summary": {
+      "description": "From 1 December, brands converted advent calendars into daily episodic giveaway series - Tonies, Hugo New Romance, Pathé Cinémas, CGR, adopt all run one prize per day with follow/like/tag mechanics. The multi-day cadence compounds reach and keeps audiences returning, making it the single most powerful format in-market.",
+      "languageBreakdown": {
+       "dutchFlanders": "Lighter in NL but present via adventskalender giveaways; Flemish brands mirror the daily-series cadence.",
+       "frenchWallonia": "The engine - 'Calendrier de l'Avent - Jour X', 'concours', 'jeu concours' recur across almost every top December post, several explicitly open to Belgium."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Highest-ROI format in-market, now proven as a multi-day engine. An ALDI daily advent-calendar giveaway ('Jour X' countdown to Christmas) would compound reach across December at low prize cost and build first-party audience.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Le calendrier de l'Avent ALDI / De ALDI-adventskalender' - a daily 'Jour X / Dag X' giveaway series counting down to Christmas with affordable, family-oriented prizes.",
+       "keyPillars": [
+        "Daily 'Jour X' cadence",
+        "Tag-a-friend mechanic",
+        "Open to Belgium FR + NL",
+        "Value prize bundles"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "hugonewromance",
+       "authorName": "Hugo New Romance",
+       "authorType": "Brand",
+       "authorFollowers": 287024,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "C'est parti pour notre calendrier de l'Avent ✨\nDu 1er au 25 décembre, on vous réserve une surprise par jour, avec plein de cadeaux romance à remporter ! \n\nEt pour ouvrir le bal, qui de mieux que @delindadane ? Aujourd'hui tentez de remporter les tomes collectors de la saga Majesty 💜💙💛",
+       "translationEn": "Our advent calendar is off! From 1 to 25 December, a surprise a day, with lots of romance gifts to win! And to open the ball, who better than @delindadane? Today, try to win the collector volumes of the Majesty saga. Giveaway open to metropolitan France, Belgium and Switzerland.",
+       "engagement": {
+        "likes": 25622,
+        "comments": 16839,
+        "shares": null,
+        "views": null,
+        "total": 16839
+       },
+       "url": "https://www.instagram.com/p/DgZ0n0Rx2qB/",
+       "whyItMatters": "The 1 December 'Jour 1' launch of a 25-day daily giveaway series, explicitly open to Belgium - the exact episodic advent mechanic ALDI can run affordably to compound December reach.",
+       "translationLocal": "Our advent calendar is off! From 1 to 25 December, a surprise a day, with lots of romance gifts to win! And to open the ball, who better than @delindadane? Today, try to win the collector volumes of the Majesty saga. Giveaway open to metropolitan France, Belgium and Switzerland."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tonies_fr",
+       "authorName": "tonies®",
+       "authorType": "Brand",
+       "authorFollowers": 301404,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "🎄 Calendrier de l'Avent @tonies_fr - Jour 1 ✨\n\nC'est parti… notre grand Calendrier de l'Avent Instagram ouvre officiellement ses portes ! ✨📅\n\nCette année, préparez-vous à vivre un mois de décembre exceptionnel :\n👉 Chaque jour, un nouveau concours sur notre page Instagram 😍\n🎁 Au total… plus de 6 800 € de cadeaux à gagner tout au long du mois ! 🔥",
+       "translationEn": "🎄 @tonies_fr Advent Calendar - Day 1. Here we go... our big Instagram Advent Calendar officially opens its doors! This year, get ready for an exceptional December: a new giveaway every day on our Instagram page, with over 6,800 EUR of gifts to win across the month!",
+       "engagement": {
+        "likes": 3213,
+        "comments": 11242,
+        "shares": null,
+        "views": null,
+        "total": 11242
+       },
+       "url": "https://www.instagram.com/p/DgZm6gxjU2O/",
+       "whyItMatters": "Explicitly frames the month as a daily giveaway calendar with a headline prize pool - the compounding-reach playbook ALDI can adapt with value family prizes.",
+       "translationLocal": "🎄 @tonies_fr Advent Calendar - Day 1. Here we go... our big Instagram Advent Calendar officially opens its doors! This year, get ready for an exceptional December: a new giveaway every day on our Instagram page, with over 6,800 EUR of gifts to win across the month!"
+      }
+     ],
+     "shortLabel": "Daily advent\ngiveaways"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Christmas markets, decor & trees",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - peak market season",
+      "timelineDetails": "'marché de noël' is now the #2 topic (~11,450) and 'sapin' ~17,500 kw; kerstmarkt/kerstboom/kerstsfeer all climb as December markets open and tree-reveals peak."
+     },
+     "summary": {
+      "description": "With December underway, Christmas markets, tree-raising and decorating are at full intensity - 'marché de noël' has risen to the second-largest topic overall. Content spans market visits, tree-decorating reveals and no-drill decorating hacks, with strong 'kerstsfeer' ambiance content in Flanders.",
+      "languageBreakdown": {
+       "dutchFlanders": "Very strong NL cluster - kerstmarkt, kerstboom, kerstdecoratie, kerstsfeer are among the top Dutch terms as Flemish markets open.",
+       "frenchWallonia": "Leads on marché de noël, sapin, décoration and 'magie de Noël' ambiance."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Decor and tree are peak-season, visually shoppable categories. ALDI's affordable decor and tree range can own 'create the magie for less', with no-drill/renter-friendly hacks that already over-perform on engagement.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'La magie de Noël à petit prix / Kerstsfeer voor minder' - affordable decor styling, tree set-up and no-drill decorating hacks, FR/NL.",
+       "keyPillars": [
+        "Affordable decor & tree",
+        "No-drill / renter-friendly hacks",
+        "Kerstmarkt / market tie-in",
+        "Bilingual FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "A nano creator's no-drill decorating hack earned 96k likes - huge engagement efficiency. Renter-friendly, low-cost decor hacks are a proven, highly shareable format for ALDI's value decor range.",
+       "translationLocal": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tillylab_",
+       "authorName": "Mathieu Moulia & Mathilde • DIY",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1251865,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "Cette année on innove !🎄 — Collaboration commerciale\n\nOn a l'habitude de faire des sapins DIY, mais cette année on va en faire un traditionnel ! Avec un avion en guise d'étoile ✨\n\nApparemment, il est conseillé de recouper le tronc de son sapin d'environ 2 cm et de bien le réhydrater pour qu'il perde moins ses aiguilles… Vous avez déjà testé ? 🎄",
+       "translationEn": "This year we're innovating! We usually make DIY trees, but this year we're doing a traditional one! With a plane as the star. Apparently you should trim about 2cm off the trunk and rehydrate it well so it loses fewer needles... Have you tried? (Also a giveaway for an xTool M2 laser cutter.)",
+       "engagement": {
+        "likes": 1550,
+        "comments": 3730,
+        "shares": null,
+        "views": null,
+        "total": 3730
+       },
+       "url": "https://www.instagram.com/reel/DgaZO6SoTYB/",
+       "whyItMatters": "A mega DIY duo sharing practical tree-care tips alongside a giveaway - the real-tree set-up moment ALDI can own with affordable trees, stands and decor plus how-to content.",
+       "translationLocal": "This year we're innovating! We usually make DIY trees, but this year we're doing a traditional one! With a plane as the star. Apparently you should trim about 2cm off the trunk and rehydrate it well so it loses fewer needles... Have you tried? (Also a giveaway for an xTool M2 laser cutter.)"
+      }
+     ],
+     "shortLabel": "Markets &\ndecor"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, handmade gifts & festive baking",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "'faitmain' (1,434) plus diychristmas/upcycling hashtags and a strengthening festive-baking/recipe stream (biscuits, risotto, cocotte giveaways) sustain consistent make-at-home content as December gifting ramps."
+     },
+     "summary": {
+      "description": "A warm make-at-home economy: DIY advent calendars, handmade gift tutorials, upcycling and - increasingly - festive baking and cooking content (Christmas biscuits, holiday recipes, Le Creuset/cocotte giveaways). Emotional framing around giving time, family cooking and homemade effort runs throughout.",
+      "languageBreakdown": {
+       "dutchFlanders": "Present via knutselen / kerst-DIY and kerstbaksels; smaller but engaged maker and baking audience.",
+       "frenchWallonia": "Leads with 'fait main', DIY calendars and festive recipes (biscuits de Noël, recettes de Noël)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Aligns ALDI with affordable, hands-on family festivity. ALDI baking and cooking ingredients plus craft supplies can be the toolkit for a homemade Christmas - a value-and-values message with strong seasonal pull.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "'Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI' - DIY advent, homemade-gift and festive-baking/cooking tutorials using affordable ALDI supplies.",
+       "keyPillars": [
+        "Festive baking & recipes",
+        "DIY advent calendar",
+        "Homemade & upcycled gifts",
+        "Value supplies toolkit"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "A mega baking creator tying Christmas biscuits to family togetherness - exactly the affordable festive-baking territory ALDI's ingredients range can own, with a recipe-share mechanic that drives comments.",
+       "translationLocal": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "zoeladiet",
+       "authorName": "Zoé Vrignaud",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 811736,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "🎄CONCOURS DE NOEL – JOUR 1 🎁\n\nDu 1er au 24 décembre, je vous donne rendez-vous chaque jour pour une nouvelle recette et surtout un nouveau cadeau à gagner ! Vous n'êtes pas prêts, j'ai décidé de vous gâter 🥹 Abonnez-vous pour ne rien louper !!!",
+       "translationEn": "🎄 CHRISTMAS GIVEAWAY - DAY 1. From 1 to 24 December, I'll see you every day for a new recipe and above all a new gift to win! You're not ready, I've decided to spoil you. Subscribe so you don't miss anything! (Day 1 prize: a Moulinex Cookeo, with a salmon-leek risotto recipe.)",
+       "engagement": {
+        "likes": 2967,
+        "comments": 3265,
+        "shares": null,
+        "views": null,
+        "total": 3265
+       },
+       "url": "https://www.instagram.com/reel/DgaeNzXJq6Q/",
+       "whyItMatters": "Fuses the daily-advent giveaway mechanic with a recipe-a-day cooking series - a format ALDI can own authentically with its food range and own-label ingredients.",
+       "translationLocal": "🎄 CHRISTMAS GIVEAWAY - DAY 1. From 1 to 24 December, I'll see you every day for a new recipe and above all a new gift to win! You're not ready, I've decided to spoil you. Subscribe so you don't miss anything! (Day 1 prize: a Moulinex Cookeo, with a salmon-leek risotto recipe.)"
+      }
+     ],
+     "shortLabel": "DIY &\nbaking"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Gift-idea discovery & wishlists",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady - sustained through December",
+      "timelineDetails": "'cadeau' (~10,300 topic) and 'idées cadeaux' (~4,350 topic) plus #ideecadeau (4,388) stay elevated throughout the window as shoppers actively hunt and finalise Christmas gifts."
+     },
+     "summary": {
+      "description": "Active gift-idea hunting runs across the window: gift guides, 'idée cadeau' round-ups, wishlist content and product recommendations (from tech to beauty to toys). The 'send this to the person who never knows what to get you' mechanic recurs, and gifting giveaways double as gift-idea showcases.",
+      "languageBreakdown": {
+       "dutchFlanders": "Present via kerstcadeau / cadeautip; Flemish gift-idea content is lighter but genuine.",
+       "frenchWallonia": "Leads with 'idée cadeau', 'cadeaux de Noël' and gift-guide round-ups."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Gift-idea discovery is a direct retail conversion lane. ALDI value gift guides - 'des cadeaux malins à petit prix / slimme cadeaus voor minder' - meet shoppers mid-decision with an affordability edge against premium recommendations.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Les idées cadeaux malines d'ALDI / Slimme cadeautips van ALDI' - value gift-guide round-ups across food, home, toys and treats.",
+       "keyPillars": [
+        "Value gift guides",
+        "'Send this to...' mechanic",
+        "Price-led recommendations",
+        "Bilingual FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "dr_sacchetti",
+       "authorName": "Dr Myriam Sacchetti | Esthétique & Ménopause",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 513563,
+       "language": "fr",
+       "postDate": "2026-11-21",
+       "contentFormat": "Reel",
+       "postText": "La plupart de mes patientes sont étonnées quand elles découvrent toutes les façons dont on utilise les LED en cabinet de médecine esthétique. 👀\n\nLa cicatrisation, les cheveux, les vergetures rouges… Alors pourquoi on ne vous parle que des rides ? 😉\n\n📌Enregistrez cette vidéo pour la retrouver et abonnez-vous pour la suite.",
+       "translationEn": "Most of my patients are surprised when they discover all the ways we use LED in aesthetic medicine. Scarring, hair, red stretch marks... So why do we only talk about wrinkles? Save this video. And maybe it's time to send it to the person who never knows what to get you for Christmas? Or straight to Aunt Janine.",
+       "engagement": {
+        "likes": 2288,
+        "comments": 9720,
+        "shares": null,
+        "views": null,
+        "total": 9720
+       },
+       "url": "https://www.instagram.com/p/Df_tISKAjOk/",
+       "whyItMatters": "A high-engagement example of the 'send this to the person who never knows what to get you' gift-idea mechanic - a shareable prompt ALDI can replicate with value product round-ups.",
+       "translationLocal": "Most of my patients are surprised when they discover all the ways we use LED in aesthetic medicine. Scarring, hair, red stretch marks... So why do we only talk about wrinkles? Save this video. And maybe it's time to send it to the person who never knows what to get you for Christmas? Or straight to Aunt Janine."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "melissaisabellee",
+       "authorName": "Melissa Isabelle",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 72908,
+       "language": "fr",
+       "postDate": "2026-12-03",
+       "contentFormat": "Image post",
+       "postText": "Je fais tirer une AUTRE carte-cadeau Amazon de 250$!!! 😁🤍✨\n\nPour participer :\n- tu dois être abonné à mon compte :)\n- liker la publication \n- tag un(e) ami(e) (chaque tag = 1 participation)\n- pour + de chances de participer, partagez la publication en story et tag @melissaisabellee\n*en participant au concours, je t'envoie ma liste de guides de cadeaux de Noël!",
+       "translationEn": "I'm giving away ANOTHER 250$ Amazon gift card!!! To enter: follow me, like the post, tag a friend (each tag = 1 entry), share to story for more chances. *By entering, I'll send you my list of Christmas gift guides!",
+       "engagement": {
+        "likes": 2070,
+        "comments": 9988,
+        "shares": null,
+        "views": null,
+        "total": 9988
+       },
+       "url": "https://www.instagram.com/p/Dgfnul-EVWZ/",
+       "whyItMatters": "Pairs a giveaway with a gift-guide lead magnet - shows how gift-idea discovery and the giveaway mechanic reinforce each other, a combination ALDI can use to drive both reach and product consideration.",
+       "translationLocal": "I'm giving away ANOTHER 250$ Amazon gift card!!! To enter: follow me, like the post, tag a friend (each tag = 1 entry), share to story for more chances. *By entering, I'll send you my list of Christmas gift guides!"
+      }
+     ],
+     "shortLabel": "Gift\nideas"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "Immediate (now, early December): the 1 December advent surge is live - launch or sustain a daily 'Jour X / Dag X' value advent-calendar giveaway now while the format is at peak engagement; do not wait.",
+     "sinterklaasPause": "Sinterklaas (6 Dec) has just passed: transition Flemish messaging out of Sinterklaas gifting and fully into kerst now; in Wallonia/Brussels maintain continuous Christmas activity.",
+     "peakCampaign": "7-24 December: full festive crescendo - daily advent giveaways, value decor & tree 'magie à petit prix', festive baking and value gift-guide round-ups, scaling to the Christmas run-in and last-minute gifting."
+    },
+    "keyContentPillars": [
+     "Daily advent-calendar giveaway series",
+     "Value decor, tree & market tie-ins",
+     "Festive baking & homemade gifts",
+     "Value gift guides",
+     "Bilingual FR/NL execution"
+    ],
+    "regionalStrategy": {
+     "flanders": "Post-Sinterklaas, pivot NL fully into kerst: lead on kerstsfeer, kerstmarkt, kerstboom and kerstcadeau, and run the daily advent-giveaway cadence in Dutch.",
+     "walloniaBrussels": "Francophone-first and the volume engine: lead on calendrier de l'avent 'Jour X', concours, cadeaux, baking and 'magie de Noël', running continuous daily festive activity through 24 December."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Sentiment not separately scored this run; mood read qualitatively from dominant advent-giveaway/'magie de Noël' framing in top content - directional, not a precise net-sentiment figure.",
+    "topContentCaveat": "Top content ranked by visibility and is France-heavy within the Francophone feed; several top posts are FR-market giveaways (some explicitly open to Belgium) - treat as directional signal of in-market creative formats, not a Belgium-only sample.",
+    "tiktokCaveat": "TikTok volume is very thin (1,585 mentions, <1%), a known characteristic of this feed; TikTok themes are inferred from the cross-platform pattern rather than a robust standalone sample.",
+    "geoCaveat": "The ~79/21 French/Dutch skew is an expected, signed-off characteristic of this category feed and not a data error; Flemish signal is genuinely lighter and should be read as indicative.",
+    "baselineCaveat": "No prior-period baseline pulled this run; volume trend is read from the within-window daily series (step-change to a 13,633 peak on 1 Dec as advent calendars opened). The final day (7 Dec) is a partial-day boundary of the rolling window and under-counts - not an ingestion gap."
+   },
+   "headlineStats": [
+    {
+     "value": "13,633",
+     "label": "Peak mentions per day, 1 Dec (advent opening)"
+    },
+    {
+     "value": "99.7k",
+     "label": "Facebook mentions, now ahead of Instagram"
+    },
+    {
+     "value": "94.4k",
+     "label": "Instagram mentions"
+    },
+    {
+     "value": "79 / 21",
+     "label": "French / Dutch split in %, directional"
+    }
+   ]
+  },
+  "fr": {
+   "meta": {
+    "reportTitle": "Analyse des signaux précoces de Noël – Belgique (4 dernières semaines, toutes plateformes dont TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-12-07",
+    "timeframe": "Mardi 10 novembre 2026 → lundi 7 décembre 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 195637,
+    "platformMix": {
+     "instagram": 94390,
+     "facebook": 99722,
+     "tiktok": 1585
+    },
+    "languageMix": {
+     "fr": 154869,
+     "nl": 40768
+    }
+   },
+   "executiveSummary": {
+    "overview": "Sur les quatre semaines glissantes jusqu'au 7 décembre, la conversation belge autour d'un Noël précoce a bondi à environ 195 600 mentions, avec un net changement de palier le 1er décembre : le volume quotidien est passé d'environ 8 900 (30 nov.) à un pic de 13 633 (1er déc.) à l'ouverture des calendriers de l'Avent, puis s'est maintenu sur un plateau de 9 000 à 11 500 par jour début décembre. Facebook (99,7k) dépasse désormais Instagram (94,4k) ; TikTok reste marginal (1 585), comme attendu pour ce flux. La saison est passée de l'attente à la célébration active, portée par les séries quotidiennes de concours du calendrier de l'Avent, les marchés de Noël et la déco, le DIY et la pâtisserie, et la recherche d'idées cadeaux.",
+    "dominantMood": "Festive, généreuse et battant son plein : « la magie de Noël » se vit désormais au lieu de s'attendre. L'ouverture de l'Avent le 1er décembre a déclenché une vague de séries de concours quotidiens « Jour 1/2/3... » et de dévoilements de marchés et de déco ; l'ambiance est chaleureuse, familiale et participative, et « tirage au sort » figure désormais dans le top 20 des sujets.",
+    "culturalNuances": "Le flux est très majoritairement francophone (fr 155k contre nl 41k, environ 79/21), une caractéristique connue et validée. Les contenus en français dominent sur calendrier de l'avent, concours et magie de Noël ; le volume néerlandophone se concentre sur kerst, kerstsfeer, kerstboom, kerstmarkt et feestdagen. Avec la Saint-Nicolas (Sinterklaas, 6 déc.) tout juste passée, la Flandre bascule pleinement dans la dernière ligne droite vers Noël : c'est le moment de faire passer les messages en néerlandais des cadeaux de Sinterklaas à kerst.",
+    "commercialOpportunity": "La série quotidienne de concours du calendrier de l'Avent est le format phare du moment et celui qui génère le plus d'engagement par publication : une mécanique de « compte à rebours » sur plusieurs jours qu'ALDI peut mener à moindre coût. Les calendriers de l'Avent à petit prix, la pâtisserie de fêtes et la déco abordable restent des espaces libres face aux concours aux lots haut de gamme, et la période qui suit la Saint-Nicolas est le moment idéal pour amplifier la campagne de Noël en Flandre."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Séries quotidiennes de concours du calendrier de l'Avent (Jour 1/2/3...)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - 1 December surge",
+      "timelineDetails": "Le moteur principal de la période : le volume grimpe fortement le 1er déc. (13 633, le pic) quand les marques lancent leurs séries quotidiennes de concours « Jour X » du calendrier de l'Avent ; « calendrier de l'avent » (environ 9 290 en sujet) et « tirage au sort » (environ 3 970 en sujet) entrent tous deux dans le top 20."
+     },
+     "summary": {
+      "description": "Depuis le 1er décembre, les marques ont transformé les calendriers de l'Avent en séries quotidiennes de concours : Tonies, Hugo New Romance, Pathé Cinémas, CGR et adopt font tous gagner un lot par jour, avec des mécaniques s'abonner / liker / taguer. Ce rythme sur plusieurs jours démultiplie la portée et fidélise le public, ce qui en fait le format le plus puissant du marché.",
+      "languageBreakdown": {
+       "dutchFlanders": "Plus discret en néerlandais mais présent via des concours d'adventskalender ; les marques flamandes reprennent le même rythme quotidien.",
+       "frenchWallonia": "Le moteur : « Calendrier de l'Avent - Jour X », « concours » et « jeu concours » reviennent dans presque toutes les publications phares de décembre, dont plusieurs explicitement ouvertes à la Belgique."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Le format au meilleur retour sur investissement du marché, désormais éprouvé sur plusieurs jours. Un concours quotidien ALDI façon calendrier de l'Avent (compte à rebours « Jour X » jusqu'à Noël) démultiplierait la portée tout au long de décembre avec des lots peu coûteux, tout en constituant une audience propriétaire.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "« Le calendrier de l'Avent ALDI / De ALDI-adventskalender » : une série de concours quotidiens « Jour X / Dag X » en compte à rebours jusqu'à Noël, avec des lots abordables pensés pour les familles.",
+       "keyPillars": [
+        "Rythme quotidien « Jour X »",
+        "Mécanique « tague un ami »",
+        "Ouvert à la Belgique FR + NL",
+        "Lots malins à petit prix"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "hugonewromance",
+       "authorName": "Hugo New Romance",
+       "authorType": "Brand",
+       "authorFollowers": 287024,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "C'est parti pour notre calendrier de l'Avent ✨\nDu 1er au 25 décembre, on vous réserve une surprise par jour, avec plein de cadeaux romance à remporter ! \n\nEt pour ouvrir le bal, qui de mieux que @delindadane ? Aujourd'hui tentez de remporter les tomes collectors de la saga Majesty 💜💙💛",
+       "translationEn": "Our advent calendar is off! From 1 to 25 December, a surprise a day, with lots of romance gifts to win! And to open the ball, who better than @delindadane? Today, try to win the collector volumes of the Majesty saga. Giveaway open to metropolitan France, Belgium and Switzerland.",
+       "engagement": {
+        "likes": 25622,
+        "comments": 16839,
+        "shares": null,
+        "views": null,
+        "total": 16839
+       },
+       "url": "https://www.instagram.com/p/DgZ0n0Rx2qB/",
+       "whyItMatters": "Le lancement « Jour 1 », le 1er décembre, d'une série de concours quotidiens sur 25 jours, explicitement ouverte à la Belgique : exactement la mécanique épisodique de l'Avent qu'ALDI peut mener à moindre coût pour démultiplier sa portée en décembre.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tonies_fr",
+       "authorName": "tonies®",
+       "authorType": "Brand",
+       "authorFollowers": 301404,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "🎄 Calendrier de l'Avent @tonies_fr - Jour 1 ✨\n\nC'est parti… notre grand Calendrier de l'Avent Instagram ouvre officiellement ses portes ! ✨📅\n\nCette année, préparez-vous à vivre un mois de décembre exceptionnel :\n👉 Chaque jour, un nouveau concours sur notre page Instagram 😍\n🎁 Au total… plus de 6 800 € de cadeaux à gagner tout au long du mois ! 🔥",
+       "translationEn": "🎄 @tonies_fr Advent Calendar - Day 1. Here we go... our big Instagram Advent Calendar officially opens its doors! This year, get ready for an exceptional December: a new giveaway every day on our Instagram page, with over 6,800 EUR of gifts to win across the month!",
+       "engagement": {
+        "likes": 3213,
+        "comments": 11242,
+        "shares": null,
+        "views": null,
+        "total": 11242
+       },
+       "url": "https://www.instagram.com/p/DgZm6gxjU2O/",
+       "whyItMatters": "Présente clairement le mois comme un calendrier de concours quotidiens avec une dotation globale mise en avant : la recette de la portée cumulée qu'ALDI peut adapter avec des lots familiaux à petit prix.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Concours\nde l'Avent"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Marchés de Noël, déco et sapins",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - peak market season",
+      "timelineDetails": "« marché de noël » est désormais le 2e sujet (environ 11 450) et « sapin » compte environ 17 500 mots-clés ; kerstmarkt, kerstboom et kerstsfeer progressent tous à l'ouverture des marchés de décembre, tandis que les dévoilements de sapins atteignent leur pic."
+     },
+     "summary": {
+      "description": "Décembre étant lancé, marchés de Noël, installation du sapin et décoration battent leur plein : « marché de noël » est devenu le deuxième sujet le plus important. Les contenus vont des visites de marchés aux sapins décorés en passant par des astuces déco sans perçage, avec de forts contenus d'ambiance « kerstsfeer » en Flandre.",
+      "languageBreakdown": {
+       "dutchFlanders": "Groupe néerlandophone très fort : kerstmarkt, kerstboom, kerstdecoratie et kerstsfeer comptent parmi les principaux termes en néerlandais à l'ouverture des marchés flamands.",
+       "frenchWallonia": "En tête sur marché de noël, sapin, décoration et l'ambiance « magie de Noël »."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "La déco et le sapin sont des catégories en pleine saison, très visuelles et faciles à acheter. La gamme déco et sapins abordable d'ALDI peut s'approprier « créer la magie pour moins cher », avec des astuces sans perçage adaptées aux locataires qui génèrent déjà un engagement supérieur à la moyenne.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "« La magie de Noël à petit prix / Kerstsfeer voor minder » : mises en scène déco abordables, installation du sapin et astuces déco sans perçage, en FR et en NL.",
+       "keyPillars": [
+        "Déco et sapin abordables",
+        "Astuces sans perçage, adaptées aux locataires",
+        "Lien avec les kerstmarkt / marchés",
+        "Bilingue FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "Une astuce déco sans perçage d'une nano-créatrice a récolté 96k likes : une efficacité d'engagement remarquable. Les astuces déco peu coûteuses et adaptées aux locataires sont un format éprouvé et très partagé pour la gamme déco à petit prix d'ALDI.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tillylab_",
+       "authorName": "Mathieu Moulia & Mathilde • DIY",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1251865,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "Cette année on innove !🎄 — Collaboration commerciale\n\nOn a l'habitude de faire des sapins DIY, mais cette année on va en faire un traditionnel ! Avec un avion en guise d'étoile ✨\n\nApparemment, il est conseillé de recouper le tronc de son sapin d'environ 2 cm et de bien le réhydrater pour qu'il perde moins ses aiguilles… Vous avez déjà testé ? 🎄",
+       "translationEn": "This year we're innovating! We usually make DIY trees, but this year we're doing a traditional one! With a plane as the star. Apparently you should trim about 2cm off the trunk and rehydrate it well so it loses fewer needles... Have you tried? (Also a giveaway for an xTool M2 laser cutter.)",
+       "engagement": {
+        "likes": 1550,
+        "comments": 3730,
+        "shares": null,
+        "views": null,
+        "total": 3730
+       },
+       "url": "https://www.instagram.com/reel/DgaZO6SoTYB/",
+       "whyItMatters": "Un duo DIY méga-influenceur partage des conseils pratiques d'entretien du sapin avec un concours à la clé : le moment de l'installation du vrai sapin, qu'ALDI peut s'approprier avec des sapins, pieds et décorations abordables et des contenus pratiques.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Marchés &\ndéco"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, cadeaux faits main et pâtisserie de fêtes",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "« faitmain » (1 434), les hashtags diychristmas et upcycling, ainsi qu'un flux croissant de pâtisserie et de recettes de fêtes (biscuits, risotto, concours de cocottes) entretiennent un contenu « fait maison » régulier à mesure que les achats de cadeaux de décembre s'intensifient."
+     },
+     "summary": {
+      "description": "Une économie chaleureuse du fait maison : calendriers de l'Avent DIY, tutoriels de cadeaux faits main, upcycling et, de plus en plus, contenus de pâtisserie et de cuisine de fêtes (biscuits de Noël, recettes des fêtes, concours Le Creuset et cocottes). Le récit émotionnel autour du temps offert, de la cuisine en famille et de l'effort fait maison est omniprésent.",
+      "languageBreakdown": {
+       "dutchFlanders": "Présent via knutselen / kerst-DIY et kerstbaksels ; une audience de créateurs et de pâtissiers plus restreinte mais engagée.",
+       "frenchWallonia": "En tête avec « fait main », les calendriers DIY et les recettes de fêtes (biscuits de Noël, recettes de Noël)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Associe ALDI à des fêtes familiales abordables et faites de ses mains. Les ingrédients de pâtisserie et de cuisine ALDI, ainsi que les fournitures créatives, peuvent devenir la boîte à outils d'un Noël fait maison : un message à la fois prix et valeurs, avec un fort attrait saisonnier.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "« Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI » : tutoriels d'Avent DIY, de cadeaux faits main et de pâtisserie et cuisine de fêtes avec des fournitures ALDI abordables.",
+       "keyPillars": [
+        "Pâtisserie et recettes de fêtes",
+        "Calendrier de l'Avent DIY",
+        "Cadeaux faits main et upcyclés",
+        "Fournitures à petit prix"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "Une méga-créatrice pâtisserie associe les biscuits de Noël aux moments en famille : exactement le terrain de la pâtisserie de fêtes abordable que la gamme d'ingrédients ALDI peut s'approprier, avec une mécanique de partage de recette qui génère des commentaires.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "zoeladiet",
+       "authorName": "Zoé Vrignaud",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 811736,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "🎄CONCOURS DE NOEL – JOUR 1 🎁\n\nDu 1er au 24 décembre, je vous donne rendez-vous chaque jour pour une nouvelle recette et surtout un nouveau cadeau à gagner ! Vous n'êtes pas prêts, j'ai décidé de vous gâter 🥹 Abonnez-vous pour ne rien louper !!!",
+       "translationEn": "🎄 CHRISTMAS GIVEAWAY - DAY 1. From 1 to 24 December, I'll see you every day for a new recipe and above all a new gift to win! You're not ready, I've decided to spoil you. Subscribe so you don't miss anything! (Day 1 prize: a Moulinex Cookeo, with a salmon-leek risotto recipe.)",
+       "engagement": {
+        "likes": 2967,
+        "comments": 3265,
+        "shares": null,
+        "views": null,
+        "total": 3265
+       },
+       "url": "https://www.instagram.com/reel/DgaeNzXJq6Q/",
+       "whyItMatters": "Associe la mécanique des concours quotidiens de l'Avent à une série « une recette par jour » : un format qu'ALDI peut s'approprier de façon crédible avec sa gamme alimentaire et ses ingrédients de marque propre.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "DIY &\npâtisserie"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Recherche d'idées cadeaux et listes d'envies",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady - sustained through December",
+      "timelineDetails": "« cadeau » (environ 10 300 en sujet) et « idées cadeaux » (environ 4 350 en sujet), ainsi que #ideecadeau (4 388), restent élevés tout au long de la période, tandis que les consommateurs cherchent et finalisent activement leurs cadeaux de Noël."
+     },
+     "summary": {
+      "description": "La recherche active d'idées cadeaux traverse toute la période : guides cadeaux, sélections « idée cadeau », listes d'envies et recommandations de produits (de la tech à la beauté en passant par les jouets). La mécanique « envoie ça à la personne qui ne sait jamais quoi t'offrir » revient souvent, et les concours de cadeaux servent aussi de vitrines d'idées cadeaux.",
+      "languageBreakdown": {
+       "dutchFlanders": "Présent via kerstcadeau / cadeautip ; les contenus flamands d'idées cadeaux sont plus discrets mais authentiques.",
+       "frenchWallonia": "En tête avec « idée cadeau », « cadeaux de Noël » et les sélections de guides cadeaux."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "La recherche d'idées cadeaux est un levier direct de conversion en magasin. Des guides cadeaux ALDI à petit prix, « des cadeaux malins à petit prix / slimme cadeaus voor minder », touchent les acheteurs en pleine décision, avec l'atout du prix face aux recommandations haut de gamme.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "« Les idées cadeaux malines d'ALDI / Slimme cadeautips van ALDI » : sélections de guides cadeaux à petit prix couvrant l'alimentation, la maison, les jouets et les gourmandises.",
+       "keyPillars": [
+        "Guides cadeaux à petit prix",
+        "Mécanique « Envoie ça à... »",
+        "Recommandations axées sur le prix",
+        "Bilingue FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "dr_sacchetti",
+       "authorName": "Dr Myriam Sacchetti | Esthétique & Ménopause",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 513563,
+       "language": "fr",
+       "postDate": "2026-11-21",
+       "contentFormat": "Reel",
+       "postText": "La plupart de mes patientes sont étonnées quand elles découvrent toutes les façons dont on utilise les LED en cabinet de médecine esthétique. 👀\n\nLa cicatrisation, les cheveux, les vergetures rouges… Alors pourquoi on ne vous parle que des rides ? 😉\n\n📌Enregistrez cette vidéo pour la retrouver et abonnez-vous pour la suite.",
+       "translationEn": "Most of my patients are surprised when they discover all the ways we use LED in aesthetic medicine. Scarring, hair, red stretch marks... So why do we only talk about wrinkles? Save this video. And maybe it's time to send it to the person who never knows what to get you for Christmas? Or straight to Aunt Janine.",
+       "engagement": {
+        "likes": 2288,
+        "comments": 9720,
+        "shares": null,
+        "views": null,
+        "total": 9720
+       },
+       "url": "https://www.instagram.com/p/Df_tISKAjOk/",
+       "whyItMatters": "Un exemple très engageant de la mécanique d'idée cadeau « envoie ça à la personne qui ne sait jamais quoi t'offrir » : une accroche facile à partager qu'ALDI peut reprendre avec des sélections de produits à petit prix.",
+       "translationLocal": null
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "melissaisabellee",
+       "authorName": "Melissa Isabelle",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 72908,
+       "language": "fr",
+       "postDate": "2026-12-03",
+       "contentFormat": "Image post",
+       "postText": "Je fais tirer une AUTRE carte-cadeau Amazon de 250$!!! 😁🤍✨\n\nPour participer :\n- tu dois être abonné à mon compte :)\n- liker la publication \n- tag un(e) ami(e) (chaque tag = 1 participation)\n- pour + de chances de participer, partagez la publication en story et tag @melissaisabellee\n*en participant au concours, je t'envoie ma liste de guides de cadeaux de Noël!",
+       "translationEn": "I'm giving away ANOTHER 250$ Amazon gift card!!! To enter: follow me, like the post, tag a friend (each tag = 1 entry), share to story for more chances. *By entering, I'll send you my list of Christmas gift guides!",
+       "engagement": {
+        "likes": 2070,
+        "comments": 9988,
+        "shares": null,
+        "views": null,
+        "total": 9988
+       },
+       "url": "https://www.instagram.com/p/Dgfnul-EVWZ/",
+       "whyItMatters": "Associe un concours à un guide cadeaux offert en échange de la participation : la preuve que recherche d'idées cadeaux et mécanique de concours se renforcent mutuellement, une combinaison qu'ALDI peut utiliser pour générer à la fois de la portée et de la considération produit.",
+       "translationLocal": null
+      }
+     ],
+     "shortLabel": "Idées\ncadeaux"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "Immédiatement (maintenant, début décembre) : la vague de l'Avent du 1er décembre est en cours. Lancez ou poursuivez dès maintenant un concours quotidien « Jour X / Dag X » façon calendrier de l'Avent à petit prix, tant que le format est au sommet de l'engagement ; n'attendez pas.",
+     "sinterklaasPause": "La Saint-Nicolas (Sinterklaas, 6 déc.) vient de passer : faites basculer dès maintenant les messages flamands des cadeaux de Sinterklaas vers kerst ; en Wallonie et à Bruxelles, maintenez une activité de Noël continue.",
+     "peakCampaign": "7-24 décembre : crescendo festif complet, avec concours quotidiens de l'Avent, déco et sapins « magie à petit prix », pâtisserie de fêtes et guides cadeaux à petit prix, en montée jusqu'à la dernière ligne droite de Noël et aux cadeaux de dernière minute."
+    },
+    "keyContentPillars": [
+     "Séries quotidiennes de concours du calendrier de l'Avent",
+     "Déco, sapins et marchés à petit prix",
+     "Pâtisserie de fêtes et cadeaux faits main",
+     "Guides cadeaux à petit prix",
+     "Exécution bilingue FR/NL"
+    ],
+    "regionalStrategy": {
+     "flanders": "Après la Saint-Nicolas, basculer entièrement la communication néerlandophone vers kerst : miser sur kerstsfeer, kerstmarkt, kerstboom et kerstcadeau, et mener le rythme quotidien des concours de l'Avent en néerlandais.",
+     "walloniaBrussels": "Francophone d'abord et moteur du volume : miser sur le calendrier de l'avent « Jour X », les concours, les cadeaux, la pâtisserie et la « magie de Noël », avec une activité festive quotidienne continue jusqu'au 24 décembre."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Le sentiment n'a pas été mesuré séparément pour cette analyse ; l'humeur est déduite qualitativement du registre dominant concours de l'Avent et « magie de Noël » dans les contenus les plus visibles. Indicatif, pas un chiffre précis de sentiment net.",
+    "topContentCaveat": "Les contenus phares sont classés par visibilité et très orientés France au sein du flux francophone ; plusieurs publications phares sont des concours du marché français (certains explicitement ouverts à la Belgique). À lire comme un signal indicatif des formats créatifs présents sur le marché, et non comme un échantillon purement belge.",
+    "tiktokCaveat": "Le volume TikTok est très faible (1 585 mentions, moins de 1 %), une caractéristique connue de ce flux ; les thèmes TikTok sont déduits du schéma multiplateforme plutôt que d'un échantillon autonome robuste.",
+    "geoCaveat": "Le déséquilibre français/néerlandais d'environ 79/21 est une caractéristique attendue et validée du flux de cette catégorie, et non une erreur de données ; le signal flamand est réellement plus faible et doit être lu comme indicatif.",
+    "baselineCaveat": "Aucune base de comparaison avec la période précédente pour cette analyse ; la tendance du volume est lue à partir de la série quotidienne de la période (changement de palier jusqu'à un pic de 13 633 le 1er déc. à l'ouverture des calendriers de l'Avent). Le dernier jour (7 déc.) est un jour partiel en limite de fenêtre glissante et sous-estime le volume ; il ne s'agit pas d'une lacune d'ingestion."
+   },
+   "headlineStats": [
+    {
+     "value": "13 633",
+     "label": "Mentions par jour au pic, 1er déc. (Avent)"
+    },
+    {
+     "value": "99,7k",
+     "label": "Mentions Facebook, désormais devant Instagram"
+    },
+    {
+     "value": "94,4k",
+     "label": "Mentions sur Instagram"
+    },
+    {
+     "value": "79 / 21",
+     "label": "Répartition FR / NL en %, indicative"
+    }
+   ]
+  },
+  "nl": {
+   "meta": {
+    "reportTitle": "Analyse van vroege kerstsignalen – België (laatste 4 weken, alle platformen incl. TikTok)",
+    "targetBrand": "ALDI Belgium",
+    "analysisDate": "2026-12-07",
+    "timeframe": "Dinsdag 10 november 2026 → maandag 7 december 2026",
+    "searchId": 228494,
+    "searchName": "Early Xmas (ID: 228494)",
+    "totalMentions": 195637,
+    "platformMix": {
+     "instagram": 94390,
+     "facebook": 99722,
+     "tiktok": 1585
+    },
+    "languageMix": {
+     "fr": 154869,
+     "nl": 40768
+    }
+   },
+   "executiveSummary": {
+    "overview": "Over de voortschrijdende vier weken tot 7 december steeg het Belgische gesprek over een vroege kerst tot zo'n 195.600 vermeldingen, met een duidelijke sprong op 1 december: het dagvolume ging van ongeveer 8.900 (30 nov.) naar een piek van 13.633 (1 dec.) toen de adventskalenders opengingen, en bleef begin december op een plateau van 9.000 tot 11.500 per dag. Facebook (99,7k) is Instagram (94,4k) nu voorbijgestoken; TikTok blijft een dun randje (1.585), zoals verwacht voor deze feed. Het seizoen is van verwachting overgegaan naar actief vieren, aangevoerd door dagelijkse winactiereeksen rond adventskalenders, kerstmarkten en decoratie, DIY en bakken, en het zoeken naar cadeau-ideeën.",
+    "dominantMood": "Feestelijk, gul en in volle gang: 'la magie de Noël' wordt nu beleefd in plaats van afgewacht. De opening van de advent op 1 december ontketende een golf van dagelijkse winactiereeksen ('Jour 1/2/3...') en onthullingen van markten en decoratie; de sfeer is warm, gezinsgericht en participatief, en 'tirage au sort' (loting) staat nu in de top 20 van onderwerpen.",
+    "culturalNuances": "De feed is sterk Franstalig (fr 155k tegenover nl 41k, ongeveer 79/21), een bekend en goedgekeurd kenmerk. Franstalige content domineert rond calendrier de l'avent, concours en magie de Noël; het Nederlandstalige volume draait om kerst, kerstsfeer, kerstboom, kerstmarkt en feestdagen. Nu Sinterklaas (6 dec.) net voorbij is, gaat Vlaanderen volledig over naar de aanloop naar kerst: het moment om de NL-boodschap te verschuiven van Sinterklaascadeaus naar kerst.",
+    "commercialOpportunity": "De dagelijkse winactiereeks rond de adventskalender is op dit moment het bepalende format in de markt, met de meeste betrokkenheid per post: een 'aftel'-mechaniek over meerdere dagen die ALDI voordelig kan uitvoeren. Betaalbare adventskalenders, feestelijk bakken en betaalbare decoratie blijven duidelijk vrije ruimte tegenover de winacties met dure prijzen, en de periode na Sinterklaas is hét moment om de Vlaamse kerstcampagne op te schalen."
+   },
+   "themes": [
+    {
+     "themeId": "theme1",
+     "themeName": "Dagelijkse winactiereeksen met adventskalender (Jour 1/2/3...)",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - 1 December surge",
+      "timelineDetails": "De belangrijkste drijfveer van de periode: het volume stijgt sterk op 1 dec. (13.633, de piek) wanneer merken hun dagelijkse 'Jour X'-winactiereeksen rond de adventskalender lanceren; 'calendrier de l'avent' (ongeveer 9.290 als onderwerp) en 'tirage au sort' (ongeveer 3.970 als onderwerp) klimmen allebei in de top 20."
+     },
+     "summary": {
+      "description": "Vanaf 1 december maakten merken van hun adventskalender een dagelijkse, episodische winactiereeks: Tonies, Hugo New Romance, Pathé Cinémas, CGR en adopt verloten allemaal elke dag een prijs, met volgen / liken / taggen als mechaniek. Dat ritme over meerdere dagen stapelt het bereik op en laat het publiek terugkomen, waardoor het het sterkste format in de markt is.",
+      "languageBreakdown": {
+       "dutchFlanders": "Lichter in het Nederlands, maar aanwezig via adventskalender-winacties; Vlaamse merken nemen hetzelfde dagelijkse ritme over.",
+       "frenchWallonia": "De motor: 'Calendrier de l'Avent - Jour X', 'concours' en 'jeu concours' komen terug in bijna elke toppost van december, waarvan enkele uitdrukkelijk open voor België."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Het format met het hoogste rendement in de markt, nu bewezen als motor over meerdere dagen. Een dagelijkse ALDI-adventswinactie ('Dag X' aftellen naar kerst) zou het bereik doorheen december opstapelen tegen lage prijskosten en een eigen publiek opbouwen.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Le calendrier de l'Avent ALDI / De ALDI-adventskalender': een dagelijkse 'Jour X / Dag X'-winactiereeks die aftelt naar kerst, met betaalbare, gezinsgerichte prijzen.",
+       "keyPillars": [
+        "Dagelijks 'Dag X'-ritme",
+        "Tag-een-vriend-mechaniek",
+        "Open voor België FR + NL",
+        "Voordelige prijzenpakketten"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "hugonewromance",
+       "authorName": "Hugo New Romance",
+       "authorType": "Brand",
+       "authorFollowers": 287024,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "C'est parti pour notre calendrier de l'Avent ✨\nDu 1er au 25 décembre, on vous réserve une surprise par jour, avec plein de cadeaux romance à remporter ! \n\nEt pour ouvrir le bal, qui de mieux que @delindadane ? Aujourd'hui tentez de remporter les tomes collectors de la saga Majesty 💜💙💛",
+       "translationEn": "Our advent calendar is off! From 1 to 25 December, a surprise a day, with lots of romance gifts to win! And to open the ball, who better than @delindadane? Today, try to win the collector volumes of the Majesty saga. Giveaway open to metropolitan France, Belgium and Switzerland.",
+       "engagement": {
+        "likes": 25622,
+        "comments": 16839,
+        "shares": null,
+        "views": null,
+        "total": 16839
+       },
+       "url": "https://www.instagram.com/p/DgZ0n0Rx2qB/",
+       "whyItMatters": "De lancering op 1 december ('Jour 1') van een dagelijkse winactiereeks over 25 dagen, uitdrukkelijk open voor België: precies de episodische adventsmechaniek die ALDI voordelig kan uitvoeren om het bereik in december op te stapelen.",
+       "translationLocal": "Daar gaan we met onze adventskalender ✨\nVan 1 tot 25 december hebben we elke dag een verrassing voor jullie, met heel veel romancecadeaus te winnen! \n\nEn wie kan het bal beter openen dan @delindadane? Maak vandaag kans op de verzamelaarsedities van de Majesty-saga 💜💙💛"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tonies_fr",
+       "authorName": "tonies®",
+       "authorType": "Brand",
+       "authorFollowers": 301404,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Image post",
+       "postText": "🎄 Calendrier de l'Avent @tonies_fr - Jour 1 ✨\n\nC'est parti… notre grand Calendrier de l'Avent Instagram ouvre officiellement ses portes ! ✨📅\n\nCette année, préparez-vous à vivre un mois de décembre exceptionnel :\n👉 Chaque jour, un nouveau concours sur notre page Instagram 😍\n🎁 Au total… plus de 6 800 € de cadeaux à gagner tout au long du mois ! 🔥",
+       "translationEn": "🎄 @tonies_fr Advent Calendar - Day 1. Here we go... our big Instagram Advent Calendar officially opens its doors! This year, get ready for an exceptional December: a new giveaway every day on our Instagram page, with over 6,800 EUR of gifts to win across the month!",
+       "engagement": {
+        "likes": 3213,
+        "comments": 11242,
+        "shares": null,
+        "views": null,
+        "total": 11242
+       },
+       "url": "https://www.instagram.com/p/DgZm6gxjU2O/",
+       "whyItMatters": "Zet de maand uitdrukkelijk neer als een kalender met dagelijkse winacties en een opvallende totale prijzenpot: het draaiboek voor opgestapeld bereik dat ALDI kan overnemen met voordelige gezinsprijzen.",
+       "translationLocal": "🎄 Adventskalender @tonies_fr - Dag 1 ✨\n\nDaar gaan we… onze grote Instagram-adventskalender opent officieel zijn deuren! ✨📅\n\nMaak je dit jaar klaar voor een uitzonderlijke decembermaand:\n👉 Elke dag een nieuwe winactie op onze Instagrampagina 😍\n🎁 In totaal… meer dan 6.800 € aan cadeaus te winnen doorheen de maand! 🔥"
+      }
+     ],
+     "shortLabel": "Dagelijkse\nwinacties"
+    },
+    {
+     "themeId": "theme2",
+     "themeName": "Kerstmarkten, decoratie en kerstbomen",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Heating up - peak market season",
+      "timelineDetails": "'marché de noël' is nu het tweede onderwerp (ongeveer 11.450) en 'sapin' telt ongeveer 17.500 trefwoorden; kerstmarkt, kerstboom en kerstsfeer stijgen allemaal nu de decembermarkten opengaan en de onthullingen van kerstbomen pieken."
+     },
+     "summary": {
+      "description": "Nu december begonnen is, zitten kerstmarkten, het zetten van de kerstboom en versieren op volle kracht: 'marché de noël' is uitgegroeid tot het op één na grootste onderwerp. De content gaat van marktbezoeken en onthullingen van versierde bomen tot decoratietips zonder boren, met sterke kerstsfeer-content in Vlaanderen.",
+      "languageBreakdown": {
+       "dutchFlanders": "Zeer sterke NL-cluster: kerstmarkt, kerstboom, kerstdecoratie en kerstsfeer behoren tot de belangrijkste Nederlandse termen nu de Vlaamse markten opengaan.",
+       "frenchWallonia": "Voorop met marché de noël, sapin, décoration en de sfeer van 'magie de Noël'."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Decoratie en kerstbomen zijn categorieën in volle seizoenspiek, visueel en makkelijk te kopen. Het betaalbare decoratie- en kerstboomaanbod van ALDI kan 'de magie voor minder' claimen, met huurvriendelijke tips zonder boren die nu al bovengemiddeld scoren op betrokkenheid.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'La magie de Noël à petit prix / Kerstsfeer voor minder': betaalbare decoratiestyling, kerstboom zetten en decoratietips zonder boren, in FR en NL.",
+       "keyPillars": [
+        "Betaalbare decoratie en kerstboom",
+        "Huurvriendelijke tips zonder boren",
+        "Link met kerstmarkten",
+        "Tweetalig FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "lavilla.oria",
+       "authorName": "Cassi | Rénovation & décoration d'intérieur",
+       "authorType": "Nano/micro influencer",
+       "authorFollowers": 7548,
+       "language": "fr",
+       "postDate": "2026-11-10",
+       "contentFormat": "Reel",
+       "postText": "🎄✨ L'astuce déco de Noël à connaître absolument !\n\nAccrocher de jolies guirlandes sans faire de trous dans les murs ? C'est possible ! 😍\n\nUne simple tringle à rideaux sans perçage, quelques guirlandes et le tour est joué ! Une déco de Noël élégante, facile à installer et sans abîmer les murs. 🤎",
+       "translationEn": "🎄✨ The Christmas decor hack you absolutely must know! Hanging pretty garlands without making holes in the walls? It's possible! A simple no-drill curtain rod, a few garlands and done! Elegant Christmas decor, easy to install and without damaging the walls.",
+       "engagement": {
+        "likes": 96354,
+        "comments": 5761,
+        "shares": null,
+        "views": null,
+        "total": 5761
+       },
+       "url": "https://www.instagram.com/reel/DfkklV9xagU/",
+       "whyItMatters": "Een decoratietip zonder boren van een nanocreator haalde 96k likes: een enorme betrokkenheid in verhouding tot het bereik. Huurvriendelijke, goedkope decoratietips zijn een bewezen en zeer deelbaar format voor het betaalbare decoratieaanbod van ALDI.",
+       "translationLocal": "🎄✨ De kerstdecoratietip die je absoluut moet kennen!\n\nMooie slingers ophangen zonder gaten in de muur te boren? Het kan! 😍\n\nEen eenvoudige gordijnroede zonder boren, een paar slingers en klaar! Elegante kerstdecoratie, makkelijk te plaatsen en zonder de muren te beschadigen. 🤎"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "tillylab_",
+       "authorName": "Mathieu Moulia & Mathilde • DIY",
+       "authorType": "Mega influencer",
+       "authorFollowers": 1251865,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "Cette année on innove !🎄 — Collaboration commerciale\n\nOn a l'habitude de faire des sapins DIY, mais cette année on va en faire un traditionnel ! Avec un avion en guise d'étoile ✨\n\nApparemment, il est conseillé de recouper le tronc de son sapin d'environ 2 cm et de bien le réhydrater pour qu'il perde moins ses aiguilles… Vous avez déjà testé ? 🎄",
+       "translationEn": "This year we're innovating! We usually make DIY trees, but this year we're doing a traditional one! With a plane as the star. Apparently you should trim about 2cm off the trunk and rehydrate it well so it loses fewer needles... Have you tried? (Also a giveaway for an xTool M2 laser cutter.)",
+       "engagement": {
+        "likes": 1550,
+        "comments": 3730,
+        "shares": null,
+        "views": null,
+        "total": 3730
+       },
+       "url": "https://www.instagram.com/reel/DgaZO6SoTYB/",
+       "whyItMatters": "Een DIY-duo met een megabereik deelt praktische tips voor de kerstboom, gekoppeld aan een winactie: het moment van de echte kerstboom zetten, dat ALDI kan claimen met betaalbare bomen, voeten en decoratie plus handige how-to-content.",
+       "translationLocal": "Dit jaar doen we het anders!🎄 — Commerciële samenwerking\n\nMeestal maken we DIY-kerstbomen, maar dit jaar gaan we voor een traditionele! Met een vliegtuig als piek ✨\n\nBlijkbaar is het aan te raden om de stam van je kerstboom ongeveer 2 cm in te korten en hem goed water te geven, zodat hij minder naalden verliest… Al eens geprobeerd? 🎄"
+      }
+     ],
+     "shortLabel": "Markten &\ndecoratie"
+    },
+    {
+     "themeId": "theme3",
+     "themeName": "DIY, zelfgemaakte cadeaus en feestelijk bakken",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady and growing",
+      "timelineDetails": "'faitmain' (1.434), de hashtags diychristmas en upcycling, en een groeiende stroom feestelijke bak- en receptcontent (koekjes, risotto, winacties met cocottes) zorgen voor constante zelfmaak-content nu het cadeauseizoen in december op gang komt."
+     },
+     "summary": {
+      "description": "Een warme zelfmaakeconomie: DIY-adventskalenders, tutorials voor zelfgemaakte cadeaus, upcycling en steeds meer feestelijke bak- en kookcontent (kerstkoekjes, feestrecepten, winacties met Le Creuset en cocottes). Het emotionele verhaal over tijd schenken, samen koken als gezin en zelfgemaakte moeite loopt overal doorheen.",
+      "languageBreakdown": {
+       "dutchFlanders": "Aanwezig via knutselen / kerst-DIY en kerstbaksels; een kleiner maar betrokken publiek van makers en bakkers.",
+       "frenchWallonia": "Voorop met 'fait main', DIY-kalenders en feestrecepten (biscuits de Noël, recettes de Noël)."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Verbindt ALDI met betaalbare feesten waarbij het gezin zelf de handen uit de mouwen steekt. Bak- en kookingrediënten van ALDI plus knutselmateriaal kunnen de gereedschapskist zijn voor een zelfgemaakte kerst: een boodschap over prijs én waarden met een sterke seizoensaantrekking.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "TikTok"
+       ],
+       "creativeConcept": "'Un Noël fait maison avec ALDI / Een zelfgemaakte kerst met ALDI': tutorials voor DIY-adventskalenders, zelfgemaakte cadeaus en feestelijk bakken en koken met betaalbare ALDI-producten.",
+       "keyPillars": [
+        "Feestelijk bakken en recepten",
+        "DIY-adventskalender",
+        "Zelfgemaakte en geüpcyclede cadeaus",
+        "Voordelige basisproducten"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "latelierderoxane",
+       "authorName": "L'atelier de Roxane",
+       "authorType": "Mega influencer",
+       "authorFollowers": 2782302,
+       "language": "fr",
+       "postDate": "2026-11-29",
+       "contentFormat": "Reel",
+       "postText": "Les biscuits cannes de Noël 🎄 \nMaman, j'ai raté l'avion… mais certainement pas le goûter ! 💌 Commente NOËL et je t'envoie directement la recette en message privé ! \nFaciles à réaliser, délicieusement sablés et parfaits pour un atelier pâtisserie en famille devant un bon film de Noël !",
+       "translationEn": "Christmas candy-cane biscuits. Mum, I missed the plane... but certainly not the snack! Comment NOËL and I'll send you the recipe by DM! Easy to make, deliciously shortbread and perfect for a family baking session in front of a good Christmas film!",
+       "engagement": {
+        "likes": 6415,
+        "comments": 4099,
+        "shares": null,
+        "views": null,
+        "total": 4099
+       },
+       "url": "https://www.instagram.com/reel/DgUnpynsVcW/",
+       "whyItMatters": "Een bakcreator met een megabereik koppelt kerstkoekjes aan samenzijn met het gezin: precies het terrein van betaalbaar feestelijk bakken dat het ingrediëntenaanbod van ALDI kan claimen, met een mechaniek om het recept te delen die reacties uitlokt.",
+       "translationLocal": "Kerstkoekjes in de vorm van zuurstokken 🎄 \nMama, ik heb het vliegtuig gemist… maar zeker niet het vieruurtje! 💌 Reageer met NOËL en ik stuur je het recept meteen via privébericht! \nMakkelijk te maken, heerlijk zandig en perfect om samen met het gezin te bakken voor een goede kerstfilm!"
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "zoeladiet",
+       "authorName": "Zoé Vrignaud",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 811736,
+       "language": "fr",
+       "postDate": "2026-12-01",
+       "contentFormat": "Reel",
+       "postText": "🎄CONCOURS DE NOEL – JOUR 1 🎁\n\nDu 1er au 24 décembre, je vous donne rendez-vous chaque jour pour une nouvelle recette et surtout un nouveau cadeau à gagner ! Vous n'êtes pas prêts, j'ai décidé de vous gâter 🥹 Abonnez-vous pour ne rien louper !!!",
+       "translationEn": "🎄 CHRISTMAS GIVEAWAY - DAY 1. From 1 to 24 December, I'll see you every day for a new recipe and above all a new gift to win! You're not ready, I've decided to spoil you. Subscribe so you don't miss anything! (Day 1 prize: a Moulinex Cookeo, with a salmon-leek risotto recipe.)",
+       "engagement": {
+        "likes": 2967,
+        "comments": 3265,
+        "shares": null,
+        "views": null,
+        "total": 3265
+       },
+       "url": "https://www.instagram.com/reel/DgaeNzXJq6Q/",
+       "whyItMatters": "Combineert de mechaniek van dagelijkse adventswinacties met een reeks 'elke dag een recept': een format dat ALDI geloofwaardig kan claimen met zijn voedingsaanbod en ingrediënten van het eigen merk.",
+       "translationLocal": "🎄KERSTWINACTIE – DAG 1 🎁\n\nVan 1 tot 24 december zie ik jullie elke dag voor een nieuw recept en vooral een nieuw cadeau om te winnen! Jullie zijn er niet klaar voor, ik heb besloten jullie te verwennen 🥹 Abonneer je zodat je niets mist!!!"
+      }
+     ],
+     "shortLabel": "DIY &\nbakken"
+    },
+    {
+     "themeId": "theme4",
+     "themeName": "Cadeau-ideeën zoeken en verlanglijstjes",
+     "dataSources": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+     ],
+     "isCrossPlatform": true,
+     "momentum": {
+      "status": "Steady - sustained through December",
+      "timelineDetails": "'cadeau' (ongeveer 10.300 als onderwerp) en 'idées cadeaux' (ongeveer 4.350 als onderwerp), plus #ideecadeau (4.388), blijven de hele periode hoog terwijl shoppers actief op zoek gaan naar kerstcadeaus en hun keuze afronden."
+     },
+     "summary": {
+      "description": "Actief zoeken naar cadeau-ideeën loopt door de hele periode: cadeaugidsen, overzichten met 'idée cadeau', verlanglijstjes en productaanbevelingen (van tech tot beauty en speelgoed). De mechaniek 'stuur dit naar wie nooit weet wat hij je moet geven' komt vaak terug, en cadeauwinacties dienen meteen ook als etalage voor cadeau-ideeën.",
+      "languageBreakdown": {
+       "dutchFlanders": "Aanwezig via kerstcadeau / cadeautip; Vlaamse content met cadeau-ideeën is lichter maar authentiek.",
+       "frenchWallonia": "Voorop met 'idée cadeau', 'cadeaux de Noël' en overzichten van cadeaugidsen."
+      }
+     },
+     "aldiImplications": {
+      "strategicValue": "Cadeau-ideeën zoeken is een directe route naar aankoop in de winkel. Voordelige cadeaugidsen van ALDI, 'des cadeaux malins à petit prix / slimme cadeaus voor minder', bereiken shoppers midden in hun beslissing, met een prijsvoordeel tegenover dure aanbevelingen.",
+      "contentActivation": {
+       "recommendedChannels": [
+        "Instagram",
+        "Facebook"
+       ],
+       "creativeConcept": "'Les idées cadeaux malines d'ALDI / Slimme cadeautips van ALDI': voordelige cadeaugidsen met voeding, wonen, speelgoed en lekkernijen.",
+       "keyPillars": [
+        "Voordelige cadeaugidsen",
+        "'Stuur dit naar...'-mechaniek",
+        "Aanbevelingen vanuit de prijs",
+        "Tweetalig FR/NL"
+       ]
+      }
+     },
+     "exampleContent": [
+      {
+       "platform": "Instagram",
+       "authorHandle": "dr_sacchetti",
+       "authorName": "Dr Myriam Sacchetti | Esthétique & Ménopause",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 513563,
+       "language": "fr",
+       "postDate": "2026-11-21",
+       "contentFormat": "Reel",
+       "postText": "La plupart de mes patientes sont étonnées quand elles découvrent toutes les façons dont on utilise les LED en cabinet de médecine esthétique. 👀\n\nLa cicatrisation, les cheveux, les vergetures rouges… Alors pourquoi on ne vous parle que des rides ? 😉\n\n📌Enregistrez cette vidéo pour la retrouver et abonnez-vous pour la suite.",
+       "translationEn": "Most of my patients are surprised when they discover all the ways we use LED in aesthetic medicine. Scarring, hair, red stretch marks... So why do we only talk about wrinkles? Save this video. And maybe it's time to send it to the person who never knows what to get you for Christmas? Or straight to Aunt Janine.",
+       "engagement": {
+        "likes": 2288,
+        "comments": 9720,
+        "shares": null,
+        "views": null,
+        "total": 9720
+       },
+       "url": "https://www.instagram.com/p/Df_tISKAjOk/",
+       "whyItMatters": "Een voorbeeld met veel betrokkenheid van de cadeau-ideemechaniek 'stuur dit naar wie nooit weet wat hij je moet geven': een deelbare prikkel die ALDI kan herhalen met voordelige productoverzichten.",
+       "translationLocal": "De meeste van mijn patiënten zijn verrast wanneer ze ontdekken op hoeveel manieren we led gebruiken in een praktijk voor esthetische geneeskunde. 👀\n\nLittekenheling, haar, rode striemen… Waarom hoor je dan alleen over rimpels? 😉\n\n📌Bewaar deze video om hem terug te vinden en abonneer je voor het vervolg."
+      },
+      {
+       "platform": "Instagram",
+       "authorHandle": "melissaisabellee",
+       "authorName": "Melissa Isabelle",
+       "authorType": "Mid-tier influencer",
+       "authorFollowers": 72908,
+       "language": "fr",
+       "postDate": "2026-12-03",
+       "contentFormat": "Image post",
+       "postText": "Je fais tirer une AUTRE carte-cadeau Amazon de 250$!!! 😁🤍✨\n\nPour participer :\n- tu dois être abonné à mon compte :)\n- liker la publication \n- tag un(e) ami(e) (chaque tag = 1 participation)\n- pour + de chances de participer, partagez la publication en story et tag @melissaisabellee\n*en participant au concours, je t'envoie ma liste de guides de cadeaux de Noël!",
+       "translationEn": "I'm giving away ANOTHER 250$ Amazon gift card!!! To enter: follow me, like the post, tag a friend (each tag = 1 entry), share to story for more chances. *By entering, I'll send you my list of Christmas gift guides!",
+       "engagement": {
+        "likes": 2070,
+        "comments": 9988,
+        "shares": null,
+        "views": null,
+        "total": 9988
+       },
+       "url": "https://www.instagram.com/p/Dgfnul-EVWZ/",
+       "whyItMatters": "Koppelt een winactie aan een cadeaugids als lokkertje: toont hoe cadeau-ideeën zoeken en de winactiemechaniek elkaar versterken, een combinatie die ALDI kan inzetten voor zowel bereik als productoverweging.",
+       "translationLocal": "Ik verloot NOG een Amazon-cadeaubon van 250$!!! 😁🤍✨\n\nZo doe je mee:\n- je moet mijn account volgen :)\n- de post liken \n- een vriend(in) taggen (elke tag = 1 deelname)\n- voor meer kans: deel de post in je story en tag @melissaisabellee\n*als je meedoet aan de winactie, stuur ik je mijn lijst met kerstcadeaugidsen!"
+      }
+     ],
+     "shortLabel": "Cadeau-\nideeën"
+    }
+   ],
+   "actionPlan": {
+    "optimalTiming": {
+     "earlyTeasers": "Meteen (nu, begin december): de adventsgolf van 1 december is bezig. Lanceer of zet nu een dagelijkse, voordelige adventswinactie 'Jour X / Dag X' voort, zolang het format op zijn hoogste betrokkenheid zit; wacht niet.",
+     "sinterklaasPause": "Sinterklaas (6 dec.) is net voorbij: schakel de Vlaamse communicatie nu over van Sinterklaascadeaus naar kerst; houd in Wallonië en Brussel de kerstactiviteit doorlopend aan.",
+     "peakCampaign": "7-24 december: volledig feestelijk crescendo met dagelijkse adventswinacties, betaalbare decoratie en kerstbomen ('magie à petit prix'), feestelijk bakken en voordelige cadeaugidsen, oplopend naar de laatste rechte lijn voor kerst en last-minutecadeaus."
+    },
+    "keyContentPillars": [
+     "Dagelijkse winactiereeksen met adventskalender",
+     "Betaalbare decoratie, kerstbomen en kerstmarkten",
+     "Feestelijk bakken en zelfgemaakte cadeaus",
+     "Voordelige cadeaugidsen",
+     "Tweetalige uitvoering FR/NL"
+    ],
+    "regionalStrategy": {
+     "flanders": "Na Sinterklaas de NL-communicatie volledig naar kerst laten kantelen: inzetten op kerstsfeer, kerstmarkt, kerstboom en kerstcadeau, en het dagelijkse ritme van adventswinacties in het Nederlands voeren.",
+     "walloniaBrussels": "Franstalig eerst en de volumemotor: inzetten op calendrier de l'avent 'Jour X', concours, cadeaus, bakken en 'magie de Noël', met doorlopende dagelijkse feestactiviteit tot 24 december."
+    }
+   },
+   "dataQualityNotes": {
+    "sentimentCaveat": "Het sentiment werd in deze analyse niet apart gescoord; de sfeer is kwalitatief afgeleid uit de dominante insteek rond adventswinacties en 'magie de Noël' in de topcontent. Indicatief, geen precies netto sentimentcijfer.",
+    "topContentCaveat": "De topcontent is gerangschikt op zichtbaarheid en sterk Frans gekleurd binnen de Franstalige feed; meerdere topposts zijn winacties van de Franse markt (sommige uitdrukkelijk open voor België). Lees dit als een indicatief signaal van de creatieve formats in de markt, niet als een puur Belgische steekproef.",
+    "tiktokCaveat": "Het TikTok-volume is zeer klein (1.585 vermeldingen, minder dan 1%), een bekend kenmerk van deze feed; TikTok-thema's zijn afgeleid uit het crossplatformpatroon en niet uit een robuuste afzonderlijke steekproef.",
+    "geoCaveat": "De scheefheid van ongeveer 79/21 tussen Frans en Nederlands is een verwacht en goedgekeurd kenmerk van de feed voor deze categorie en geen datafout; het Vlaamse signaal is echt lichter en moet als indicatief gelezen worden.",
+    "baselineCaveat": "Voor deze analyse is geen basislijn van de vorige periode opgehaald; de volumetrend is afgelezen uit de dagelijkse reeks binnen de periode (sprong naar een piek van 13.633 op 1 dec. toen de adventskalenders opengingen). De laatste dag (7 dec.) is een onvolledige dag aan de rand van het voortschrijdende venster en telt te weinig; dit is geen hiaat in de data-inname."
+   },
+   "headlineStats": [
+    {
+     "value": "13.633",
+     "label": "Vermeldingen per dag op de piek, 1 dec."
+    },
+    {
+     "value": "99,7k",
+     "label": "Facebook-vermeldingen, nu vóór Instagram"
+    },
+    {
+     "value": "94,4k",
+     "label": "Vermeldingen op Instagram"
+    },
+    {
+     "value": "79 / 21",
+     "label": "Verdeling FR / NL in %, indicatief"
+    }
+   ]
+  }
+ }
+}
